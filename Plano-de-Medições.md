@@ -37,9 +37,9 @@ G1 - Garantir a qualidade do código
 Q1 - O código está manutenível?
 
 ## Métricas
-|                     |   |
-|---------------------|---|
+
 | Métrica             | M1 - Complexidade Ciclomática  |
+|--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição | Avaliar a qualidade e manutenibilidade do código.  |
 | Descrição           |  A complexidade ciclomática contempla o número de caminhos possíveis dentro de um sistema, que pode ser representado por um grafo, onde cada nó representa um bloco de código e cada aresta, um caminho diferente. |
 | Fórmula             | V(G) = e - n + p Onde ‘V(G)' é a complexidade ciclomática, ‘n’, o número de vértices; ‘e’, de arestas; e ‘p’, de componentes conectados. |
@@ -49,9 +49,8 @@ Q1 - O código está manutenível?
 | Análise             | Nível aceitável - 0 a 25; Refatoração de método - 26 a 60; Muito complexa (perigo) - 61 e acima   |
 | Ação                | Realizar uma refatoração dos métodos com alta complexidade. |
 
-|                     |   |
-|---------------------|---|
 | Métrica             | M2 - Duplicidade do Código  |
+|--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição |  Garantir reaproveitamento de código, tornando a modularização mais efetiva. |
 | Descrição           |  Blocos de código semelhantes ou idênticos que poderiam ter sido ser reaproveitados. |
 | Fórmula             |   |
@@ -61,9 +60,8 @@ Q1 - O código está manutenível?
 | Análise             | Índices abaixo de 25 são considerados ideais. |
 | Ação                | Realizar uma refatoração visando o reaproveitamento de blocos código. |
 
-|                     |   |
-|---------------------|---|
 | Métrica             | M3 - Folha de estilo |
+|--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição | Garantir uma padronização estética do código, clareza e boas práticas da programação.  |
 | Descrição           | Trata-se de um conjunto de regras baseados na linguagem e boas práticas da comunidade.|
 | Fórmula             | - |
@@ -73,9 +71,8 @@ Q1 - O código está manutenível?
 | Análise             |A ferramenta irá apontar trechos do código onde regras da folha de estilo forem violadas.|
 | Ação                | Refatorar as linhas apontadas pela ferramenta.  |
 
-|                     |   |
-|---------------------|---|
 | Métrica             | M4 - Média de linhas por método |
+|--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição | Garantir que os atomicidade dos métodos, deixando-o mais claro, manutenível e deixando o código mais bem modularizado.|
 | Descrição           | Trata-se de uma média entre o número de linhas e o número de métodos. |
 | Fórmula             |  M = linhas de código/ número de métodos |
@@ -85,9 +82,8 @@ Q1 - O código está manutenível?
 | Análise             |   |
 | Ação                | Refatorar o método com um grande número de linhas em dois ou mais, com um número menor de métodos e com menos tarefas. |
 
-|                     |   |
-|---------------------|---|
 | Métrica             | M5 - Cobertura de testes  |
+|--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição | Avaliar a qualidade do software e detectar erros no desenvolvimento.  |
 | Descrição           | Verifica a porção do código que passou por testes unitários  |
 | Fórmula             |  C = total de linhas/linhas testadas |
