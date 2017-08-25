@@ -38,6 +38,8 @@ A cada sprint a baseline do projeto deve ser atualizada, tem início na versão 
 
 O projeto deve conter duas principais branchs. A branch master e a branch development. Para ilustrar seu funcionamento vamos simular o funcionamento de uma funcionalidade x, sendo codificada. O primeiro passo é criar uma branch a partir da master que contém o código estável na versão mais atual, a partir dessa nova branch então é desenvolvida a funcionalidade x, após o desenvolvimento da funcionalidade x ser completado deve ser feito um pull request para a branch development que deve aceitar essa funcionalidade e as demais desenvolvidas da sprint, e somente quando todas as funcionalidades desenvolvidas na sprint foram incorporadas e testadas na development que deve ocorrer o merge entre as branchs master e development.
 
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/branch.jpg)
+
 ## 3. Controle de Mudança
 
 ### 3.1 Milestones
@@ -105,4 +107,3 @@ O Travis CI será a ferramenta de integração contínua utilizada no projeto, n
 ## 7. Deployment
 
 Após o desenvolvimento de uma versão estável do software a aplicação será hospedada no serviço heroku, e em comunicação com os stakeholders será decidido a compra de domínios e a evolução do serviço com versões pagas do heroku.
-
