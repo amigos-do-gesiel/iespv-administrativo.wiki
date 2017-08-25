@@ -1,0 +1,108 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|23/08/2017|0.1|Versão inicial |Anderson Silva, Ulysses Bernard|
+|25/08/2017|0.2|Detalhando o Ambinete e refinando o documento|Ulysses Bernard|
+
+#### Versão 0.2
+
+## 1 Introdução
+O plano de gerenciamento de configuração de software tem a finalidade de definir as ferramentas utilizadas nesse projeto. Este documento irá detalhar toda a infraestrutura do projeto, detalhando tópicos relevantes para a organização, controle de mudanças e Commits e o ambiente de desenvolvimento.
+
+
+### 1.3 Resultados esperados
+Com o desenvolvimento e a aplicação desse plano espera-se que o ambiente se apresente estável para os integrantes do time e para o sistema destinado a produção do software.
+
+## 2 Organização
+Essa etapa do documento especifica a parte organizacional do projeto, esclarecendo politica de documentos, artefatos e branchs.
+
+### 2.1 Identificação dos documentos
+
+Todos os artefatos produzidos devem possuir nome significativos que indique o seu propósito, ocasionalmente em que seu título fique bastante extenso, abreviação devem ser feitas com a primeira letra de cada palavra que componha seu título.
+
+### 2.2 Localização dos Artefatos
+
+Os artefatos estão estruturados em campos da engenharia de software: Engenharia de requisitos, Processo, Gerência de projeto e Arquitetura e design
+
+### 2.3 Versão dos Artefatos
+
+Os artefatos de documentação são criados no google drive, e quando finalizados são enviados para a wiki do projeto. E todas as futuras evoluções de documentação ocorrem na wiki sem a necessidade de edição no google drive.
+Toda evolução de documentação deve ser indicado o envolvido e um breve resumo das área alteradas.
+
+### 2.4 Baseline do Projeto
+
+A cada sprint a baseline do projeto deve ser atualizada, tem início na versão 1.0, que será atribuída após a sprint zero ser concluída.
+
+### 2.5 Branches
+
+O projeto deve conter duas principais branchs. A branch master e a branch development. Para ilustrar seu funcionamento vamos simular o funcionamento de uma funcionalidade x, sendo codificada. O primeiro passo é criar uma branch a partir da master que contém o código estável na versão mais atual, a partir dessa nova branch então é desenvolvida a funcionalidade x, após o desenvolvimento da funcionalidade x ser completado deve ser feito um pull request para a branch development que deve aceitar essa funcionalidade e as demais desenvolvidas da sprint, e somente quando todas as funcionalidades desenvolvidas na sprint foram incorporadas e testadas na development que deve ocorrer o merge entre as branchs master e development.
+
+## 3. Controle de Mudança
+
+### 3.1 Milestones
+
+As solicitações de mudanças no código devem ser realizadas através de issues, para maior compreensão da mudança sugerida deve ser criada uma milestone com título significativo e descrição informando as histórias de usuário afetadas pela as alterações que a issue propõe.
+
+### 3.2 Issues
+
+A criação de uma issue está condicionada à criação de uma milestone que deve esclarecer a área das mudanças propostas. Na descrição da issue deve estar presente: data de solicitação, data de aprovação, responsável por aprovar alterações e detalhamento da alteração proposta.
+
+## 4. Commits
+
+### 4.1 Comentário do commit
+
+O comentário do commit devem ser feitos especificando a modificação realizada no código, deve ser escrito em língua inglesa e de maneira sucinta, sem informações não relevantes para o contexto do projeto.   
+
+Exemplo:
+
+```shell
+    git commit -m "Creating Car Model"
+```
+
+### 4.2 Política de Commits
+
+Em caso  de pareamento o commit deverá possuir a assinatura das pessoas envolvidas no pareamento. Nestes casos deverá ser utilizado o uso do --author ou do siggned-off-by, para que todos que contribuíram para o desenvolvimento tenham visibilidade na contribuição do github.
+
+Exemplos:
+
+```shell
+git commit --author
+```
+```shell
+git commit -s
+```
+
+
+## 5. Ambiente
+
+O conflitos causados por diferenças de configurações no ambiente de desenvolvimento muitas vezes acarretam em esforço excessivo para o desenvolvimento do software, isso ocorre pois o número de dependências de uma tecnologia pode se mostrar grande, e a equipe de desenvolvimento gastaria demasiado tempo fazer uma configuração de ambiente igual em todos os ambientes de desenvolvimento e do ambiente de produção, para sanar esse problema foi desenvolvido algumas soluções automatizadas, que trabalham desenvolvendo ambientes iguais com o uso de máquina virtuais ou containers.
+
+
+### 5.1 Vagrant
+
+O vagrant será o fornecedor de ambiente de desenvolvimento, ele junto do programa virtualbox irá gerar um sistema operacional idêntico para todos os membros da equipe, junto com as dependências para rodar a linguagem python e o framework Django.
+A ferramenta vagrant também auxiliará a ter um ambiente de produção estável, auxiliando a identificar as dependências do produto para configurar o ambiente do servidor de produção.
+
+## 6. Ferramentas
+
+A tabela abaixo descreve as ferramentas a serem utilizadas no projeto.
+
+Ferramenta | Versão | Descrição
+-----------|--------|----------------
+Python     |3.5     |Linguagem de programação utilizada
+Django     |1.9.8   |Framework de desenvolvimento web
+Git        |2.14    |Sistema de versionamento de código
+GitHub     |2.14    |Ferramenta de gerenciamento dos artefatos
+PostgreSql|9.6     |Banco de dados relacional open source
+Travis CI  |        |Ferramenta de Integração Contínua
+
+###6.1 Travis CI
+
+O Travis CI será a ferramenta de integração contínua utilizada no projeto, nela será analisado a boa execução do programa e métricas de boa qualidade que codigo tais como complexidade ciclomática, duplicidade do código, folha de estilo, média de linhas por método e testes unitários.
+
+
+## 7. Deployment
+
+Após o desenvolvimento de uma versão estável do software a aplicação será hospedada no serviço heroku, e em comunicação com os stakeholders será decidido a compra de domínios e a evolução do serviço com versões pagas do heroku.
+
