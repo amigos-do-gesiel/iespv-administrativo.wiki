@@ -6,7 +6,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |24 de agosto de 2017| 0.1| Criação do documento, definição e elaboração do GQM| Marco Kuroiva|
 |24 de agosto de 2017  | 0.2 | Ferramentas de qualidade, revisão do plano GQM | Caio Nunes |
-
+|25 de agosto de 2017 | 0.3 | Refinamento das métricas determinadas | Caio Nunes |
 
 ## Introdução
 
@@ -44,8 +44,8 @@ Q1 - O código está manutenível?
 | Descrição           |  A complexidade ciclomática contempla o número de caminhos possíveis dentro de um sistema, que pode ser representado por um grafo, onde cada nó representa um bloco de código e cada aresta, um caminho diferente. |
 | Fórmula             | V(G) = e - n + p Onde ‘V(G)' é a complexidade ciclomática, ‘n’, o número de vértices; ‘e’, de arestas; e ‘p’, de componentes conectados. |
 | Escala da Medição   | Racional  |
-| Coleta              |   |
-| Procedimentos       |   |
+| Coleta              | A coleta será elaborada por meio da ferramenta _Codepaths_  |
+| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua, bloqueando commits que ultrapassem  o limite determinado. |
 | Análise             | Nível aceitável - 0 a 25; Refatoração de método - 26 a 60; Muito complexa (perigo) - 61 e acima   |
 | Ação                | Realizar uma refatoração dos métodos com alta complexidade. |
 
@@ -53,10 +53,10 @@ Q1 - O código está manutenível?
 |--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição |  Garantir reaproveitamento de código, tornando a modularização mais efetiva. |
 | Descrição           |  Blocos de código semelhantes ou idênticos que poderiam ter sido ser reaproveitados. |
-| Fórmula             |   |
+| Fórmula             | ---  |
 | Escala da Medição   | Racional  |
-| Coleta              |   |
-| Procedimentos       |   |
+| Coleta              | A coleta será efetuada através da ferramenta _PyFlakes_  |
+| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua.  |
 | Análise             | Índices abaixo de 25 são considerados ideais. |
 | Ação                | Realizar uma refatoração visando o reaproveitamento de blocos código. |
 
@@ -64,10 +64,10 @@ Q1 - O código está manutenível?
 |--------------------------|-----------------------------------------------------------------------------------|
 | Objetivo da Medição | Garantir uma padronização estética do código, clareza e boas práticas da programação.  |
 | Descrição           | Trata-se de um conjunto de regras baseados na linguagem e boas práticas da comunidade.|
-| Fórmula             | - |
+| Fórmula             | --- |
 | Escala da Medição   |  Racional |
-| Coleta              |   |
-| Procedimentos       |   |
+| Coleta              | A coleta será efetuada através da folha de estilo padrão do python: _Pep8_.  |
+| Procedimentos       | Coleta da métrica através da folha de estilo presente na integração contínua, impedindo commits que não respeitem a mesma.  |
 | Análise             |A ferramenta irá apontar trechos do código onde regras da folha de estilo forem violadas.|
 | Ação                | Refatorar as linhas apontadas pela ferramenta.  |
 
@@ -77,9 +77,9 @@ Q1 - O código está manutenível?
 | Descrição           | Trata-se de uma média entre o número de linhas e o número de métodos. |
 | Fórmula             |  M = linhas de código/ número de métodos |
 | Escala da Medição   | Racional  |
-| Coleta              |   |
-| Procedimentos       |   |
-| Análise             |   |
+| Coleta              | A coleta será efetuada através da ferramenta PyFlakes.  |
+| Procedimentos       | Coleta da métrica através da ferramente presente na integração contínua.  |
+| Análise             | A ferramenta irá apontar trechos de código onde os métodos ultrapassam a média de linhas sugeridas.  |
 | Ação                | Refatorar o método com um grande número de linhas em dois ou mais, com um número menor de métodos e com menos tarefas. |
 
 | Métrica             | M5 - Cobertura de testes  |
@@ -88,8 +88,8 @@ Q1 - O código está manutenível?
 | Descrição           | Verifica a porção do código que passou por testes unitários  |
 | Fórmula             |  C = total de linhas/linhas testadas |
 | Escala da Medição   | Racional  |
-| Coleta              |   |
-| Procedimentos       |   |
+| Coleta              | A coleta será efetuada através da ferramenta _PyTest_  |
+| Procedimentos       | Coleta da métrica através da ferramente presente na integração contínua, impedindo commits que não estejam devidamente testados.  |
 | Análise             | Como meta de desenvolvimento foi definido que o teste deve cobrir pelo menos 90% do código |
 | Ação                | Caso a meta esteja longe de ser cumprida, alocar mais responsáveis por realizar os testes. |
 
