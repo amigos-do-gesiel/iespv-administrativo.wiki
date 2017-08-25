@@ -24,7 +24,7 @@ Figura 1: Estrutura hierárquica do GQM. FONTE: BASILI, 1994, p. 529.
 ## Goal (Objetivos)
 G1 - Garantir a qualidade do código
 
-|  | |
+| | |
 |:----------:|:-------:|
 |Analisar|o código desenvolvido|
 |Com o propósito de|avaliar e corrigir|
@@ -37,6 +37,75 @@ G1 - Garantir a qualidade do código
 Q1 - O código está manutenível?
 
 ## Métricas
+|                     |   |
+|---------------------|---|
+| Métrica             | M1 - Complexidade Ciclomática  |
+| Objetivo da Medição | Avaliar a qualidade e manutenibilidade do código.  |
+| Descrição           |  A complexidade ciclomática contempla o número de caminhos possíveis dentro de um sistema, que pode ser representado por um grafo, onde cada nó representa um bloco de código e cada aresta, um caminho diferente. |
+| Fórmula             | V(G) = e - n + p Onde ‘V(G)' é a complexidade ciclomática, ‘n’, o número de vértices; ‘e’, de arestas; e ‘p’, de componentes conectados. |
+| Escala da Medição   | Racional  |
+| Coleta              |   |
+| Procedimentos       |   |
+| Análise             | Nível aceitável - 0 a 25; Refatoração de método - 26 a 60; Muito complexa (perigo) - 61 e acima   |
+| Ação                | Realizar uma refatoração dos métodos com alta complexidade. |
 
+|                     |   |
+|---------------------|---|
+| Métrica             | M2 - Duplicidade do Código  |
+| Objetivo da Medição |  Garantir reaproveitamento de código, tornando a modularização mais efetiva. |
+| Descrição           |  Blocos de código semelhantes ou idênticos que poderiam ter sido ser reaproveitados. |
+| Fórmula             |   |
+| Escala da Medição   | Racional  |
+| Coleta              |   |
+| Procedimentos       |   |
+| Análise             | Índices abaixo de 25 são considerados ideais. |
+| Ação                | Realizar uma refatoração visando o reaproveitamento de blocos código. |
 
+|                     |   |
+|---------------------|---|
+| Métrica             | M3 - Folha de estilo |
+| Objetivo da Medição | Garantir uma padronização estética do código, clareza e boas práticas da programação.  |
+| Descrição           | Trata-se de um conjunto de regras baseados na linguagem e boas práticas da comunidade.|
+| Fórmula             | - |
+| Escala da Medição   |  Racional |
+| Coleta              |   |
+| Procedimentos       |   |
+| Análise             |A ferramenta irá apontar trechos do código onde regras da folha de estilo forem violadas.|
+| Ação                | Refatorar as linhas apontadas pela ferramenta.  |
 
+|                     |   |
+|---------------------|---|
+| Métrica             | M4 - Média de linhas por método |
+| Objetivo da Medição | Garantir que os atomicidade dos métodos, deixando-o mais claro, manutenível e deixando o código mais bem modularizado.|
+| Descrição           | Trata-se de uma média entre o número de linhas e o número de métodos. |
+| Fórmula             |  M = linhas de código/ número de métodos |
+| Escala da Medição   | Racional  |
+| Coleta              |   |
+| Procedimentos       |   |
+| Análise             |   |
+| Ação                | Refatorar o método com um grande número de linhas em dois ou mais, com um número menor de métodos e com menos tarefas. |
+
+|                     |   |
+|---------------------|---|
+| Métrica             | M5 - Cobertura de testes  |
+| Objetivo da Medição | Avaliar a qualidade do software e detectar erros no desenvolvimento.  |
+| Descrição           | Verifica a porção do código que passou por testes unitários  |
+| Fórmula             |  C = total de linhas/linhas testadas |
+| Escala da Medição   | Racional  |
+| Coleta              |   |
+| Procedimentos       |   |
+| Análise             | Como meta de desenvolvimento foi definido que o teste deve cobrir pelo menos 90% do código |
+| Ação                | Caso a meta esteja longe de ser cumprida, alocar mais responsáveis por realizar os testes. |
+
+## Ferramentas
+
+Para análise das métricas estabelecidas no plano GQM, foram selecionadas as seguintes ferramentas:
+* pytest, pytest-cov: Ferramenta da linguagem de programação python utilizada para criação de testes unitários.
+* pep8: Folha de estilo padrão da linguagem python, para avaliação das boas práticas de programação da mesma.
+* PyFlakes: Ferramenta para análise estática de código que detecta erros anti-patterns e erros lógicos.
+* Codepaths: Ferramenta para análise de complexidade ciclomática do código.
+
+As ferramentas serão inseridas através da integração contínua no repositório, possibilitando uma verificação completa de todas as métricas determinadas.
+## Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
