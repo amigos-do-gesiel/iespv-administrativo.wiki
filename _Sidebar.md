@@ -17,7 +17,7 @@
 
 ## **Gerência de Projeto**
 * [Plano de Gerenciamento de Qualidade](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Medi%C3%A7%C3%B5es)
-* [Plano de Gerenciamento de Comunicação]()
+* [Plano de Gerenciamento de Comunicação](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/gerenciamento_configuracao)
 * [Plano de Gerenciamento de Configuração]()
 
 ## **Arquitetura e Design**
