@@ -93,6 +93,9 @@ Q1 - O código está manutenível?
 | Análise             | Como meta de desenvolvimento foi definido que o teste deve cobrir pelo menos 90% do código |
 | Ação                | Caso a meta esteja longe de ser cumprida, alocar mais responsáveis por realizar os testes. |
 
+## Matriz de Rastreabilidade
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/rastreabilidade.jpeg)
+
 ## Ferramentas
 
 Para análise das métricas estabelecidas no plano GQM, foram selecionadas as seguintes ferramentas:
