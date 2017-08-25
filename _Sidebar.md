@@ -7,7 +7,7 @@
 ## **Engenharia de Requisitos**
 * [Documento de Visão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Vis%C3%A3o)
 * [5W2H](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/5W2H)
-* [Questionário]()
+* [Entrevista]()
 * [NFR]()
 * [Diagrama de Causa-Efeito](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Diagrama-de-Causa-Efeito)
 * [Modelagem I*](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Modelagem-I*)
