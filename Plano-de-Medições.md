@@ -19,7 +19,7 @@ Para a definição e seleção das métricas, a abordagem GQM (Goal-Question-Met
 * Nível Quantitativo (Metric - Métrica): As métricas sao definidas com o objetivo de responder às perguntas.
 Estes níveis se organizam de forma hierárquica e cada ítem de um nível é capaz de gerar um ou vários ítens do nível abaixo. Observe a representação da hierarquia na figura 1.
 
-![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/gqm.jpeg)
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/plan.jpeg)
 
 Figura 1: Estrutura hierárquica do GQM. FONTE: BASILI, 1994, p. 529.
 
