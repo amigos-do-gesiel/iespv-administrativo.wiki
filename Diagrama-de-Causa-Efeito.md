@@ -1,7 +1,7 @@
 ## Histórico de Versões
 |    Data    |  Versão |        Descrição       |        Autor(es)          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|9 de agosto de 2017 | 0.1| Criação do diagrama| Jeferson Alves |
+|11 de agosto de 2017 | 0.1| Criação do diagrama| Jeferson Alves |
 |13 de agosto de 2017  | 0.2 | Adicionando novas células | Jeferson Alves |
 |22 de agosto de 2017  | 0.3 | Revisão e correção | Jeferson Alves |
 
