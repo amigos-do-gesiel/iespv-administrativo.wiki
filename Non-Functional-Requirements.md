@@ -4,8 +4,10 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 | 17/08/2017| 0.1 | NFR | Anderson Silva e Guilherme Sant'Ana |
 | 19/08/2017| 0.2 | Descrição dos requisitos | Anderson Silva |
+| 25/08/2017| 0.3 | Descrição do grafo SIG | Guilherme Sant'Ana|
 
 # NFR Framework
+O grafo SIG(Softgoal Interdependency Graph) é responsável pelo detalhamento dos requisitos não funcionais, desde seu nível mais abstrato, quando é captado com o processo de elicitação de requisitos , até sua possível solução e implementação no produto final. O grafo também auxilia da visualização das dependência dos requisitos e auxiam os desenvolvedores a tomar as medidas necessárias para assegurar a qualidade do produto.
 
 ![GrafoSIGV1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/GrafoSIG(1).png)
 
