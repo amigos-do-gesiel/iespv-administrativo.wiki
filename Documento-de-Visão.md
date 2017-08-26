@@ -6,18 +6,18 @@
 
 ## Sumário
 
-1. [Introdução](#1-Introdução)
+1. [Introdução](#1-Introdução)  
 
 2. [Envolvidos](#2-envolvidos)  
   2.1 [Cliente](#21-cliente)  
   2.2 [Usuários](#22-usuários)  
   2.3 [Equipe de Projeto](##2-equipe-de-projeto)  
 
-4. [Não Escopo](#4-não-escopo)
+4. [Não Escopo](#4-não-escopo)  
 # Documento de Visão
 ## Gerenciamento de Doações, Instituto Elos de Solidariedade
 
-# 1. Introdução  
+# 1. Introdução
 O documento de visão aborda o escopo do projeto, as necessidades do cliente e o entendimento do engenheiro de software e os demais membros da equipe, sobre o produto e o projeto.  
 
 A seguir vamos explicar quem são os envolvidos no projeto, ou seja, quem é o cliente, para quem é destinado o produto e o responsável por criar e elaborar o produto. Posteriormente será abordado uma visão macro do escopo do projeto, na qual temos uma explicação mais detalhada do produto, das necessidades do cliente e dos requisitos básicos devem ser atendidos. E por último temos os entregáveis que são os itens que devem ser entregues para cliente ao final de todo o processo do projeto.  
@@ -32,7 +32,7 @@ Assim o cliente é o Instituto Elos de Solidariedade, que é administrado e diri
 ## 2.2 Usuários  
 Os usuários do sistema são basicamente as atendentes/telefonistas, q administradora e a diretora. A ideia é que o acesso seja restrito a apenas alguns cargos do instituto, por exemplo, os motoboys não devem ter acesso ao sistema. Os cargos que possuem acesso ao sistema devem ser divididos em níveis de usuários, pois algumas informações referente as doações e aos doadores devem ser acessadas apenas por alguns cargos.  
 
-## 2.3 Equipe de projeto  
+## 2.3 Equipe de projeto
 A equipe de projeto será responsável por elaborar toda documentação do produto e desenvolver o mesmo. Seguindo a metodologia híbrida, a equipe deve se envolver bastante com o cliente e com os usuários para definição dos requisitos. É importante que os encontros entre a equipe e o cliente sejam semanais ou quinzenais.  
 
 # 4. Não Escopo  
