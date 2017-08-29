@@ -22,3 +22,4 @@
 * [Plano de Gerenciamento de Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
 
 ## **Arquitetura e Design**
+* [Contrato de Operações](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Contrato-de-Operações)
