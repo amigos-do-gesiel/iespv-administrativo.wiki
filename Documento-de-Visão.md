@@ -2,7 +2,8 @@
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
 |24/08/2017|0.1| Criação da estrutura e elaboração dos tópicos 1, 2 e 3 | Gesiel Freitas, Guilherme Sant’Ana |
-|24/08/2017|0.2| Tópico 4 não escopo | Guilherme Sant'Ana|  
+|24/08/2017|0.2| Tópico 4 não escopo | Guilherme Sant'Ana|
+|24/08/2017|0.3| Tópico 5 Entregáveis| Gesiel Freitas|  
 
 ## Sumário
 
@@ -13,7 +14,8 @@
   2.2 [Usuários](#22-usuários)  
   2.3 [Equipe de Projeto](##2-equipe-de-projeto)  
 
-4. [Não Escopo](#4-não-escopo)  
+4. [Não Escopo](#4-não-escopo)
+5. [Entregáveis](#5-entregáveis)  
 # Documento de Visão
 ## Gerenciamento de Doações, Instituto Elos de Solidariedade
 
@@ -37,3 +39,11 @@ A equipe de projeto será responsável por elaborar toda documentação do produ
 
 # 4. Não Escopo  
 Não faz parte do escopo do projeto as atividades de gerenciamento automático dos doadores, substituição do principal meio de contato da instituição e substituição da forma como os doadores realizam suas doações.  
+
+# 5. Entregáveis
+
+<p style="text-align: justify;"><b>Ao final de todo o processo a equipe deve entregar:</b></p> 
+
+** A documentação do produto, para ajudar em futuras manutenções e refatorações que o cliente deseja fazer no sistema. 
+** O sistema com todas as funcionalidades descritas no item 3.3, exatamente como foi combinado com o cliente.
+** Um manual com instruções de como usar o sistema, ou fazer um treinamento para ensinar o cliente como usar as funcionalidades do produto.
