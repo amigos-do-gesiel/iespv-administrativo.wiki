@@ -8,10 +8,7 @@
 
 
 # 1. Introdução
-
 # 2. Contratos de Operações
-	
-
 ## 2.1 Doador
 
 ### 2.1.1 Cadastrar Doador  
