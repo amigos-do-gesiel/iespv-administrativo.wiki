@@ -12,32 +12,43 @@
 2. [Envolvidos](#2-envolvidos)  
   2.1 [Cliente](#21-cliente)  
   2.2 [Usuários](#22-usuários)  
-  2.3 [Equipe de Projeto](##2-equipe-de-projeto)  
-
+  2.3 [Equipe de Projeto](##2-equipe-de-projeto)
+3. [Escopo](#3-escopo)
+	3.1 [Problema e Solução](##31-problema-e-solução)	
+		3.1.1 [Armazenamento](###311-armazenamento)	
+		3.1.2 [Tempo](###312-tempo)	
+		3.1.3 [Segurança](###313-segurança)
+		3.1.4 [Solução](###314-solução)
+	3.2 [Benefícios](##32-benefícios)	
+	3.3 [Funcionalidades](##33-funcionalidades)	
+	3.4 [Especificações Gerais](##34-especificações-gerais)
 4. [Não Escopo](#4-não-escopo)
 5. [Entregáveis](#5-entregáveis)  
-# Documento de Visão
-## Gerenciamento de Doações, Instituto Elos de Solidariedade
 
 # 1. Introdução
-O documento de visão aborda o escopo do projeto, as necessidades do cliente e o entendimento do engenheiro de software e os demais membros da equipe, sobre o produto e o projeto.  
 
-A seguir vamos explicar quem são os envolvidos no projeto, ou seja, quem é o cliente, para quem é destinado o produto e o responsável por criar e elaborar o produto. Posteriormente será abordado uma visão macro do escopo do projeto, na qual temos uma explicação mais detalhada do produto, das necessidades do cliente e dos requisitos básicos devem ser atendidos. E por último temos os entregáveis que são os itens que devem ser entregues para cliente ao final de todo o processo do projeto.  
+<p style="text-align: center;">O documento de visão aborda o escopo do projeto, as necessidades do cliente e o entendimento do engenheiro de software e os demais membros da equipe, sobre o produto e o projeto. </p>
 
-O conteúdo dos itens citados acima foram adquiridos através das reuniões com o cliente e da entrevista que a equipe elaborou para o cliente responder algumas perguntas que ajudaram a esclarecer dúvidas que a equipe tinha.
+<p style="text-align: center;">A seguir vamos explicar quem são os envolvidos no projeto, ou seja, quem é o cliente, para quem é destinado o produto e o responsável por criar e elaborar o produto. Posteriormente será abordado uma visão macro do escopo do projeto, na qual temos uma explicação mais detalhada do produto, das necessidades do cliente e dos requisitos básicos devem ser atendidos. E por último temos os entregáveis que são os itens que devem ser entregues para cliente ao final de todo o processo do projeto.</p>  
+
+<p style="text-align: center;">O conteúdo dos itens citados acima foram adquiridos através das reuniões com o cliente e da entrevista que a equipe elaborou para o cliente responder algumas perguntas que ajudaram a esclarecer dúvidas que a equipe tinha.</p>
 
 # 2. Envolvidos
 ## 2.1 Cliente
-O Instituto Elos de Solidariedade é um instituto que realiza muitos trabalhos beneficentes com um público muito diversificado, e para ajudar tanta gente o instituto dispõe apenas das doações de pessoas que se solidarizam pela causa pois eles não recebem  nenhuma ajuda do governo. As pessoas que ajudam o instituto são chamadas de doadores(as).  
 
-Assim o cliente é o Instituto Elos de Solidariedade, que é administrado e dirigido pela Kathia com ajuda da Marina, necessita de um sistema para gerenciar as doações que atualmente é feita de forma manual, em fichas e cadernos.  
+<p style="text-align: center;">O Instituto Elos de Solidariedade é um instituto que realiza muitos trabalhos beneficentes com um público muito diversificado, e para ajudar tanta gente o instituto dispõe apenas das doações de pessoas que se solidarizam pela causa pois eles não recebem  nenhuma ajuda do governo. As pessoas que ajudam o instituto são chamadas de doadores(as).</p> 
+
+<p style="text-align: center;">Assim o cliente é o Instituto Elos de Solidariedade, que é administrado e dirigido pela Kathia com ajuda da Marina, necessita de um sistema para gerenciar as doações que atualmente é feita de forma manual, em fichas e cadernos.</p>
+
 ## 2.2 Usuários  
-Os usuários do sistema são basicamente as atendentes/telefonistas, q administradora e a diretora. A ideia é que o acesso seja restrito a apenas alguns cargos do instituto, por exemplo, os motoboys não devem ter acesso ao sistema. Os cargos que possuem acesso ao sistema devem ser divididos em níveis de usuários, pois algumas informações referente as doações e aos doadores devem ser acessadas apenas por alguns cargos.  
+
+<p style="text-align: center;">Os usuários do sistema são basicamente as atendentes/telefonistas, q administradora e a diretora. A ideia é que o acesso seja restrito a apenas alguns cargos do instituto, por exemplo, os motoboys não devem ter acesso ao sistema. Os cargos que possuem acesso ao sistema devem ser divididos em níveis de usuários, pois algumas informações referente as doações e aos doadores devem ser acessadas apenas por alguns cargos.</p>
 
 ## 2.3 Equipe de projeto
-A equipe de projeto será responsável por elaborar toda documentação do produto e desenvolver o mesmo. Seguindo a metodologia híbrida, a equipe deve se envolver bastante com o cliente e com os usuários para definição dos requisitos. É importante que os encontros entre a equipe e o cliente sejam semanais ou quinzenais.
 
-# 3.0 Escopo
+<p style="text-align: center;">A equipe de projeto será responsável por elaborar toda documentação do produto e desenvolver o mesmo. Seguindo a metodologia híbrida, a equipe deve se envolver bastante com o cliente e com os usuários para definição dos requisitos. É importante que os encontros entre a equipe e o cliente sejam semanais ou quinzenais.</p>
+
+# 3. Escopo
 
 ## 3.1 Problema e Solução
 
@@ -56,7 +67,8 @@ A equipe de projeto será responsável por elaborar toda documentação do produ
 <p style="text-align: center;">Como o cadastro com os dados dos doadores é guardado apenas em fichas, existe a necessidade de uma maior segurança no armazenamento dos dados. Em episódios anteriores, informações foram roubadas por pessoas má intencionadas que, no atual modelo de gerenciamento de doações do instituto, possuem acesso às fichas dos doadores, ou seja, a todas as informações dos mesmos.</p>
 
 ### 3.1.4 Diagrama de causa e efeito escama de peixe
-O diagrama escama de Peixe  mostra de que forma os diferentes subsistemas contribuem para o problema analisado. Os vários subsistemas são conectados por um linha central, que por sua vez é conectada a um problema central. ( Ranstrad, H.;Ziaeenia,M., 2013 ).
+
+<p style="text-align: center;">O diagrama escama de Peixe  mostra de que forma os diferentes subsistemas contribuem para o problema analisado. Os vários subsistemas são conectados por um linha central, que por sua vez é conectada a um problema central. ( Ranstrad, H.;Ziaeenia,M., 2013 ).</p>
 
 ### 3.1.4 - Solução
 
@@ -82,7 +94,6 @@ O diagrama escama de Peixe  mostra de que forma os diferentes subsistemas contri
 | 4 | Gerenciar receita| Possibilita o controle de gerência das receitas, e do exercício contábil.|
 
 ## 3.4 - Especificações Gerais
-
 <p style="text-align: center;">O sistema será hospedado num servidor online, na forma de uma aplicação web (site).</p>
 
 <p style="text-align: center;">O acesso ao sistema será feito por login, em dois níveis de utilização : Administrador e atendentes.</p>
@@ -95,8 +106,9 @@ O diagrama escama de Peixe  mostra de que forma os diferentes subsistemas contri
 
 <p style="text-align: center;">Necessário que exista uma serviço de e-mail contratado próprio, para que a instituição consiga enviar e-mails para todos os doadores com uma maior facilidade.</p>
  
-# 4. Não Escopo  
-Não faz parte do escopo do projeto as atividades de gerenciamento automático dos doadores, substituição do principal meio de contato da instituição e substituição da forma como os doadores realizam suas doações.  
+# 4. Não Escopo 
+
+<p style="text-align: center;">Não faz parte do escopo do projeto as atividades de gerenciamento automático dos doadores, substituição do principal meio de contato da instituição e substituição da forma como os doadores realizam suas doações.</p>
 
 # 5. Entregáveis
 
