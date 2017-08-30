@@ -1,8 +1,8 @@
 ### Histórico de Versão
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
-|24/08/2017|0.1| | Gesiel Freitas |
-|24/08/2017|0.3| | Gesiel Freitas| 
+|20/08/2017|0.1| creação do tópico 1, 1.1 e seus subtopicos | Gesiel Freitas |
+|22/08/2017|0.2| creação do subtopico 1.3 e | Gesiel Freitas| 
 
 # 1.  Metodologias de desenvolvimento
 
@@ -36,6 +36,8 @@
 
 <p style="text-align: center;">Nesta fase define-se um caso de negócio para o sistema e limita o escopo do projeto. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
+![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/concepcao.jpg)
+
 **A fase de concepção tem por objetivos:* 
 * Definir o escopo do software: 
   * Visão do Projeto. 
@@ -55,7 +57,7 @@
 
 <p style="text-align: center;">A fase de Elaboração é a segunda fase a ser executada no RUP e tem por finalidade: Analisar o domínio do problema, definir a arquitetura e desenvolver o plano do projeto e eliminar os riscos. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
-*Imagem do diagrama de baleia elaboração
+![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/elaboracao.jpg)
 
 **A fase de Elaboração tem por objetivos:** 
 * Capturar a maioria dos requisitos. 
@@ -71,6 +73,8 @@
 
 <p style="text-align: center;">Durante a fase de construção, é desenvolvido e testado todos os recursos do sistema restantes. Esta fase é conhecida como sendo um processo de fabricação onde o produto final é um software funcional. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
+![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/construcao.jpg)
+
 **A fase de Construção tem por objetivos:** 
 * Produzir a versão para beta-testes 
 * A ênfase é na produção de um software operacional 
@@ -81,9 +85,48 @@
 #### 1.1.1.4 Fase Transição 
 <p style="text-align: center;">Durante a fase de transição o produto de software sai do ambiente de desenvolvimento e vai para o de produção para uso dos usuários finais, nesta fase espera-se feedback para corrigir erros e lançar atualizações. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
+![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/transicao.jpg)
+
 **A fase de Transição tem por objetivos:** 
 * Validar o sistema em relação às expectativas dos usuários. 
 * Beta testes e operacionalização do software. 
 * Conversão de dados. 
 * Treinamento de usuários. 
 * Correção de erros, pequenas melhorias, pequenos ajustes. (Kruchten).
+
+## 1.3 Extreme Programming (XP)
+
+<p style="text-align: center;">Extreme Programming (XP) é uma metodologia de desenvolvimento de software ágil com foco em qualidade da equipe e qualidade dos projetos, apoiada por seus valore: comunicação, simplicidade, coragem feedback e respeito esses valores nos submetem ao conhecimento de que o XP é uma metodologia baseada em comportamentos e atitudes dos envolvidos. Dessa forma ela proporciona que o projeto seja executado dentro do prazo e orçamento.</p>
+
+### 1.3.1 Principais Papéis do XP
+
+**Analista de testes**
+<p style="text-align: center;">Analistas de teste em um projeto XP têm um papel proativo. No início de cada iteração, eles ajudam clientes e desenvolvedores a escrever testes para as histórias, antes mesmo que elas sejam implementadas.</p>
+
+**Arquitetos de software**
+<p style="text-align: center;">Arquitetos de software em um projeto XP, asseguram que a arquitetura seja suficiente e adequada ao sistema proposto.</p>
+
+**Gerente do projeto**
+<p style="text-align: center;">Gerentes de projeto servem de ponte entre a equipe, os clientes e eventuais fornecedores. Ele assegura que as pessoas certas dialoguem dentro da equipe e fora dela. Nesse sentido, age como um facilitador no fluxo de comunicação do projeto.</p>
+
+**Programadores**  
+<p style="text-align: center;">Programadores em uma equipe XP trabalham em pares implementando histórias. Eles também estimam as histórias no Jogo do Planejamento e automatizam tarefas repetitivas.</p>
+
+### 1.3.2 Principais Práticas do XP
+
+**Integração contínua**
+<p style="text-align: center;">Integração contínua consiste em integrar o trabalho diversas vezes ao dia, assegurando que a base de código permaneça consistente ao final de cada integração.</p>
+
+**Programação em Par (pareamento)**
+<p style="text-align: center;">Esta técnica consiste em duas pessoas (desenvolvedores) desenvolvendo na mesma máquina ao mesmo tempo, somando seus conhecimentos para a implementação do código.</p>
+
+**Desenvolvimento orientado a testes**
+<p style="text-align: center;">Nesta prática usa-se o TDD - Test Driver Development, onde os testes são escritos antes da implementação do requisito.</p>
+
+
+# 2. Justificativa da Abordagem
+
+ciclo de vida adotado no projeto
+	Este projeto adotará um ciclo de vida híbrido onde utilizará de artefatos do RUP, SCRUM e do XP, assim como boas práticas dos mesmos para um melhor aproveitamento dos recursos disponíveis;
+
+# 3. Processo de desenvolvimento
