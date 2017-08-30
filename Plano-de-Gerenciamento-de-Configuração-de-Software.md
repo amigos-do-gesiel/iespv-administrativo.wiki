@@ -4,7 +4,7 @@
 |:----:|:------:|:---------:|:-----:|
 |23/08/2017|0.1|Versão inicial |Anderson Silva, Ulysses Bernard|
 |25/08/2017|0.2|Detalhando o Ambinete e refinando o documento|Ulysses Bernard|
-|30/08/2017|0.3|Atualização no banco de dados utilizado, correções ortográficas no documento   |Caio Nunes|
+|30/08/2017|0.3|Atualização no banco de dados utilizado, correções ortográficas no documento, Referências Bibliográficas|Caio Nunes|
 #### Versão 0.3
 
 ## 1. Introdução
@@ -96,8 +96,8 @@ Python     |3.5     |Linguagem de programação utilizada
 Django     |1.9.8   |Framework de desenvolvimento web
 Git        |2.14    |Sistema de versionamento de código
 GitHub     |2.14    |Ferramenta de gerenciamento dos artefatos
-MariaDB|10.1.9     |Banco de dados relacional open source
-Travis CI  |        |Ferramenta de Integração Contínua
+MariaDB    |10.1.9  |Banco de dados relacional open source
+Travis CI  |--------|Ferramenta de Integração Contínua
 
 ### 6.1. Travis CI
 
@@ -107,3 +107,37 @@ O Travis CI será a ferramenta de integração contínua utilizada no projeto, n
 ## 7. Deployment
 
 Após o desenvolvimento de uma versão estável do software a aplicação será hospedada no serviço heroku, e em comunicação com os stakeholders será decidido a compra de domínios e a evolução do serviço com versões pagas do heroku.
+
+## 8. Tutorial de Instalação
+
+### 8.1 Ferramentas necessárias__
+- Vagrant: https://www.vagrantup.com/downloads.html
+- virtualbox: https://www.virtualbox.org/wiki/Downloads
+
+### 8.2 Principais comandos
+
+__2.1 Inicia a máquina virtual mantendo-a no virtualbox__  
+`$  vagrant up --provider=virtualbox`
+
+__2.2 O vagrant provision atualiza a box com os scripts do puppet e do shell.__  
+`$ vagrant provision`
+
+__2.3 Devemos entrar na maquina virtual através do comandos__  
+`$ vagrant ssh`
+
+__2.4 A pasta com o projeto pode ser encontrada com o seguinte comando__  
+`$ cd /vagrant/<Pasta do Projeto>`
+
+__2.5 Para rodar a aplicação execute o comandos__   
+`$ python manage.py runserver 0.0.0.0:8000`
+
+
+__2.6 Agora para acessarmos o sistema colocamos o endereço IP disponível na arquivo VagrantFile na url do browser.__  
+`<IP>`
+
+__2.7 Para encerrar a box, digite no terminal:__
+`$ vagrant halt`
+
+__Caso queira destruir a máquina virtual criada, utilize o ''vagrant destroy'' que remove todos os traços do ambiente de desenvolvimento.__
+
+  `$ vagrant destroy`
