@@ -12,6 +12,7 @@
 * [Diagrama de Causa-Efeito](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Diagrama-de-Causa-Efeito)
 * [Modelagem I*](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Modelagem-I*)
 * [Rich Picture]()
+* [Gerenciamento de Requisitos]()
 
 ## **Processo**
 * [Modelo do Processo]()
