@@ -165,7 +165,9 @@ Membros responsáveis pelo desenvolvimento e implementação da solução em sof
 
 ![Processo](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.png)
 <p style="text-align: center;"><i>Imagem 5 - Processo de desenvolvimento</i></p>
-![Subprocesso Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.png)
+
+![Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.png)
 <p style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></p>
-![Subprocesso de mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.png)
+
+![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.png)
 <p style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></p>
