@@ -85,7 +85,7 @@
 #### 1.1.1.4 Fase Transição 
 <p style="text-align: center;">Durante a fase de transição o produto de software sai do ambiente de desenvolvimento e vai para o de produção para uso dos usuários finais, nesta fase espera-se feedback para corrigir erros e lançar atualizações. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
-![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/transicao.jpg)
+![Transicao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/transicao.jpg)
 
 **A fase de Transição tem por objetivos:** 
 * Validar o sistema em relação às expectativas dos usuários. 
@@ -163,9 +163,9 @@ Membros responsáveis pelo desenvolvimento e implementação da solução em sof
 
 3.5 Processo
 
-![Processo Geral.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.jpg)
+![Processo](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.png)
 <p style="text-align: center;"><i>Imagem 5 - Processo de desenvolvimento</i></p>
-![Subprocesso Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.jpg)
+![Subprocesso Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.png)
 <p style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></p>
-![Subprocesso de mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_mudancas.png)
+![Subprocesso de mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.png)
 <p style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></p>
