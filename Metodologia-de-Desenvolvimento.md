@@ -130,3 +130,42 @@ ciclo de vida adotado no projeto
 	Este projeto adotará um ciclo de vida híbrido onde utilizará de artefatos do RUP, SCRUM e do XP, assim como boas práticas dos mesmos para um melhor aproveitamento dos recursos disponíveis;
 
 # 3. Processo de desenvolvimento
+
+Um processo de desenvolvimento é um conjunto de passos ordenados e executados que tem por objetivo criar um software ou desenvolver um já existente.
+
+## 3.1 Nível Modelagem de  Requisitos
+
+Este nível tem o objetivo de entendimento do problema, análise da viabilidade, e elicitação dos requisitos do software. Uma vez que esta etapa for concluída, mesma poderá sofrer mudanças e estas podem ser detectadas em qualquer fase do projeto uma vez que a gerência de mudanças é executada em todo o processo. 
+
+## 3.2 Arquitetura e design
+Este nível tem o objetivo de determinar as atividades no nível de arquitetura e design do projeto determinando as atividades e os artefatos necessários para um bom entendimento da arquitetura do software como um todo, determinar o plano de gerenciamento de configuração e de qualidade assim como o diagrama de classes.
+
+## 3.3 Time
+
+O nível de time está fortemente baseado no Scrum e tem por objetivo a implementação das histórias de usuários.
+
+## 3.4 Papéis
+
+**Arquiteto de software**
+É o responsável por definir a arquitetura e as tecnologias que serão usadas para o desenvolvimento do projeto, assim como validar artefatos relacionados ao design do software como diagrama de classe e demais que se forem necessários.
+
+**Engenheiro de Software**
+Responsável por analisar a viabilidade do projeto seus riscos e elicitar os requisitos assim como determinar o prazo de conclusão do projeto.
+
+**Product Owner (P.O)**
+É o membro responsável por manter o backlog do produto visível a todos, priorizar as histórias que vão fazer parte do backlog da sprint, ele deve garantir o valor do trabalho que a equipe entrega. O Product Owner é o único membro responsável por aceitar as histórias implementadas na sprint.
+
+**Scrum Master**
+Membro da equipe responsável por garantir que cada uma das práticas do Scrum seja cumprida corretamente pelo restante do time.
+
+**Time de desenvolvimento (Time)**
+Membros responsáveis pelo desenvolvimento e implementação da solução em software baseado nos problemas do cliente que foram identificados.
+
+3.5 Processo
+
+![Processo Geral.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.jpg)
+<p style="text-align: center;"><i>Imagem 5 - Processo de desenvolvimento</i></p>
+![Subprocesso Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.jpg)
+<p style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></p>
+![Subprocesso de mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_mudancas.png)
+<p style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></p>
