@@ -3,7 +3,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |28 de agosto de 2017 | 0.1| Elaboração e Desenho | Jeferson Alves |
 |30 de agosto de 2017  | 0.2 | Digitalização da imagem | Jeferson Alves |
-|31 de agosto de 2017|Introdução|Finalidade e escopo do rich picture|Ulysses Lara
+|31 de agosto de 2017|0.3|Finalidade e escopo do rich picture|Ulysses Lara
 
 ## 1- Introdução
 ### 1.1 - Finalidade
