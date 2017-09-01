@@ -376,10 +376,10 @@ Atividade visa elaborar o documento de visão, documento essencial para definir 
 **Artefatos de saída:**
   - Documento de visão.
 
-#### 3.6.2.1 Elaborar plano de qualidade
+#### 3.6.2.3 Elaborar plano de qualidade
 
 
-#### 3.6.2.2 Elaborar plano de gerência de configuração 
+#### 3.6.2.4 Elaborar plano de gerência de configuração 
 
 Atividade onde são definidas práticas de desenvolvimento como controle de versão, controle de mudanças e auditorias das configurações.
 
@@ -392,7 +392,47 @@ Atividade onde são definidas práticas de desenvolvimento como controle de vers
 **Artefatos de saída:**
   - Planos de gerência de configuração de software.
 
+#### 3.6.2.5 Diagrama de classes 
 
+Atividade para ela elaboração do diagrama de classes. Documento arquitetural essencial que para execução do projeto. Destacado por sua importância.
+
+**Papéis envolvidos:** 
+  - Engenheiro de Software. 
+
+**Artefatos de entrada:**
+  - Não possui.
+
+**Artefatos de saída:**
+  - Diagrama de classes.
+
+#### 3.6.2.6 Definir arquitetura 
+
+Atividade que define decisões arquiteturais do desenvolvimento do software, captura e transmite as decisões arquiteturas significativas que foram tomadas em relação ao sistema e como esse funciona e sua integração entre partes.
+
+**Papéis envolvidos:** 
+  - Engenheiro de Software. 
+
+**Artefatos de entrada:**
+  - Diagrama de classe.
+
+**Artefatos de saída:**
+  - Documento de arquitetura.
+
+#### 3.6.2.7 Diagrama de atividades 
+
+**Papéis envolvidos:**  
+
+**Artefatos de entrada:**
+
+**Artefatos de saída:**
+
+#### 3.6.2.8 Contrato de operações 
+
+**Papéis envolvidos:**  
+
+**Artefatos de entrada:**
+
+**Artefatos de saída:**
 
 
 ### 3.6.3 Time
