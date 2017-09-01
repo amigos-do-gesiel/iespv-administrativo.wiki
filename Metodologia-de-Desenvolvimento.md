@@ -96,6 +96,74 @@
 * Treinamento de usuários. 
 * Correção de erros, pequenas melhorias, pequenos ajustes. (Kruchten).
 
+## 1.2 SCRUM	 
+### 1.2.1 Introdução
+
+O Scrum é um framework ágil usado para o desenvolvimento e manutenção de produtos complexos, em contrapartida dos frameworks tradicionais, o scrum é focado na produtividade de itens que agregam alto valor ao projeto, dispensando trabalhos que não se mostrem relevantes para o desenvolvimento do produto final.
+
+Das vantagens mais significativas do uso do scrum, está a leveza e a simplicidade do framework, sendo relativamente fácil a execução do framework em organizações de baixo a médio porte, o que dá à equipe uma noção muito boa do escopo do projeto trabalhado, o que ameniza atritos dentro da organização.
+
+Apesar da simplicidade, o scrum por muitas vezes pode se demonstrar difícil de dominar, pois sua aplicação na prática pode-se tornar desarmônica em determinadas organizações, por essas razões o scrum deixa alguns quesitos bem flexíveis dentro do seu framework sendo sujeito a adaptações que melhor abordam o contexto situado.
+
+### 1.2.2 Time Scrum
+
+O scrum trabalha empregando papéis simples em sua abordagem, sendo composto pelos Product Owner, o time de desenvolvimento e o scrum master. Os times scrum são visto como auto-organizáveis sem a necessidade de um agente externo para realizar a entrega do produto.
+
+Os papéis principais do scrum são:
+
+**Product Owner**
+
+O Product Owner é caracterizado por ser um membro da equipe que representa o dono do produto, este é o responsável pelo valor do produto, sendo ele a pessoa encarregada pelo gerenciamento do 	backlog do produto e por fazer o time compreender os itens do backlog de produto.
+
+**Time de Desenvolvimento**
+
+O time de desenvolvimento consiste de pessoas profissionalmente especializadas que realizam o trabalho de incrementar o produto, com os itens do backlog . Um time de 	desenvolvimento ideal são multifuncionais com cada membro possuindo as mesmas habilidade para contribuir no incremento do produto.
+
+**Scrum Master**
+
+O Scrum Master é o membro com a função de fazer com que o scrum funciona,porém não é visto como um líder ou um chefe do processo, já que o time de desenvolvimento, teoricamente, não necessita de uma pessoa com essas características.  Sua função é 	empregada como um auxiliador da execução do framework de modo a garantir o entendimento da equipe sobre artefatos e processos empregados.
+
+
+### 1.2.3 Sprint
+
+A sprint é o principal evento que o framework scrum adota, sendo ele o centro de toda gestão elaborada. Tal evento é dividido em alguns eventos de menores porte, sendo eles:
+
+* Planejamento da Sprint
+* Execução da sprint
+* Revisão da Sprint
+* Retrospectiva da Sprint
+
+O Planejamento da sprint é feito a partir de uma reunião envolvendo os membros do times scrum, nesta reunião são avaliados os item do backlog do produto a serem desenvolvidos durante o período da sprint, quebrando eles em histórias de usuários, sendo priorizado os itens mais importantes contido nesse backlog. Nesta etapa é necessário que todos os membros da equipe cheguem a um consenso do objetivo da sprint a ser realizada.
+
+A execução da sprint é onde ocorre a realização das historias dos usuários. Nesta etapa é que os requisitos do produto se apresentam com a menor abstração, sendo implementadas pequenas funcionalidades que, por fim, agregarão ao produto final. Nessa etapa a o scrum aplica algumas regras empíricas para o bom desenvolvimento como a reunião diária e o pareamento.
+
+Na etapa da revisão da sprint temos a apresentação do incremento elaborado no decorrer da sprint mostrando o que foi possível realizar. Nessa parte é necessário definir quais incrementos entrarão para o produto e quais serão descontinuados ou adaptados para sprint futuras.
+
+Enquanto na etapa de revisão, o foco está no produto. Na etapa de retrospectiva o assunto abordado pelo time é o processo utilizado no decorrer da sprint, avaliando o que foi benéfico para o desenvolvimento e o que se demonstrou ser empecilhos para o projeto, essa discussão tem por objetivo melhorar a adaptação do processo no contexto do desenvolvimento do produto.
+
+
+### 1.2.4 Artefatos do Scrum
+
+Os artefatos realizados no scrum objetivam representar o valor do projeto, auxiliando o time scrum a enxergar seu escopo, eles são:
+
+**Backlog do produto**		
+
+O Backlog do produto é a lista de requisitos da aplicação, nela é contida todas as informações do projeto e tudo que a aplicação necessita para ser entregue. 	
+
+**Backlog da sprint**
+
+O 	backlog da sprint é o conjunto de requisitos que serão elaborados 	na sprint, esses requisitos são retirados do backlog do produto. A sua criação ocorre durante o planejamento da sprint.	 
+
+**Histórias de usuários**
+
+As	histórias são um descritivo claro do ponto de vista de um stakeholder do projeto. São desenvolvidas para serem simples e bem descritivos sobre a funcionalidade a ser implementada. Em geral, as histórias são partes de requisitos retirados do backlog da sprint.
+
+### 1.2.5 Visão geral
+
+![imagem_scrum.jpeg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/ciclo_scrum.jpeg)
+
+
+
 ## 1.3 Extreme Programming (XP)
 
 <p style="text-align: center;">Extreme Programming (XP) é uma metodologia de desenvolvimento de software ágil com foco em qualidade da equipe e qualidade dos projetos, apoiada por seus valore: comunicação, simplicidade, coragem feedback e respeito esses valores nos submetem ao conhecimento de que o XP é uma metodologia baseada em comportamentos e atitudes dos envolvidos. Dessa forma ela proporciona que o projeto seja executado dentro do prazo e orçamento.</p>
@@ -170,6 +238,7 @@ Membros responsáveis pelo desenvolvimento e implementação da solução em sof
 
 ![Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.jpg)
 <span style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></span>
+
 
 ![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.jpg)
 <span style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></span>
@@ -424,7 +493,7 @@ Essa atividade consiste no processo de integração de tudo que foi realizado na
 
 ### 3.6.4 Gerencia de Configuração
 
-## 4 Referencias:
+## 4 Referencias
 
 Devmedia - metodologia-de-desenvolvimento-de-software - disponível em <http://www.devmedia.com.br/metodologia-de-desenvolvimento-de-software/1903>
 
@@ -440,3 +509,8 @@ Desenvolvimento ágil - extreme programming: programação em par - disponível 
 Desenvolvimento ágil - extreme programming: tdd - disponível em <http://www.desenvolvimentoagil.com.br/xp/praticas/tdd/>
 
 Devmedia - extreme programmin: boas práticas - disponível em <http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
+
+Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>. Acesso em 3 de agosto de 2017.
+
+Scrim Guilde. Disponível em: <http://www.scrumguides.org/scrum-guide.html>. Acesso em 3 de agosto de 2017.
+
