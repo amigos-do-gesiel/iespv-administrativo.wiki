@@ -90,7 +90,7 @@ Os templates no modelo MTV tem o mesmo papel das views no modelo MVC, ela tem o 
 As views no MTV são as que causam maior desentendimento para os usuario do MVC, porem pode ser visto apenas como uma questão de nomenclatura, por esses motivos é importante deixar claro que essas views são mais próximas do conceito de controller do que propriamente as views do modelo MVC, elas são denominadas dessa maneira pois foi a maneira que os criadores viram, que a view são os dados que o usuário pode visualizar e nao como eles visualizam, portanto, nessa arquitetura a view é a responsável pelo o retorno da url junto do respectivos dados a serem exibidos para o usuário, em comunicação constante entre a camada dos templates e a camada das models.
 
 
-[mtv_implementacao.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/mtv_implementacao.png)
+![mtv_implementacao.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/mtv_implementacao.png)
 
 fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
