@@ -49,12 +49,14 @@ A arquitetura proposta tem como objetivo promover facilidade e flexibilidade par
 * Conexão com a internet
 
 # 4 - Backlog do produto
+(link para o backlog)
 
 # 5 - Visão Lógica
 
 A plataforma do Instituto Pró-Vidas utiliza como base o MTV, apesar da variedade dos usuários todos terão acesso ao site por meio de um navegador web, ao acessar a página ele deverão ter contato com a view que irá executar todas as ações lógicas para desempenhar a função da aplicação web.
 
 ## 5.1 - Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+(inserir diagrama de classe)
 
 # 6 - Visão de Implementação
 
@@ -98,8 +100,11 @@ fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
 
 # 7 - Visão de Caso de Uso
+(Link para doc de caso de uso)
 
 # 8 - Tamanho e Desempenho
+
+Por conta da natureza da aplicação, espera-se que os usuários sejam apenas os funcionários, devidamente cadastrados, do Instituto Elos de Solidariedade. Por conta disso, não é prevista uma grande quantidade de acessos nem o processamento de um grande volume de dados, por tanto não será exigente quanto ao hardware de hospedagem da plataforma. Portanto, o grande fator limitante no quesito desempenho é a velocidade da conexão e do servidor.
 
 # 9. Referências Bibliográficas
 
