@@ -1,8 +1,10 @@
 ### Histórico de Versão
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
-|20/08/2017|0.1| creação do tópico 1, 1.1 e seus subtopicos | Gesiel Freitas |
-|22/08/2017|0.2| creação do subtopico 1.3 e | Gesiel Freitas| 
+|20/08/2017|0.1| creação dos tópicos 1, 1.1 e seus subtopicos | Gesiel Freitas |
+|22/08/2017|0.2| creação do subtopico 1.3 | Gesiel Freitas| 
+|22/08/2017|0.2| creação do subtopico 2 | Gesiel Freitas| 
+|22/08/2017|0.2| creação dos tópicos 3.1, 3.3 e 4| Gesiel Freitas| 
 
 # 1.  Metodologias de desenvolvimento
 
@@ -161,13 +163,280 @@ Membro da equipe responsável por garantir que cada uma das práticas do Scrum s
 **Time de desenvolvimento (Time)**
 Membros responsáveis pelo desenvolvimento e implementação da solução em software baseado nos problemas do cliente que foram identificados.
 
-3.5 Processo
+# 3.5 Processo
 
-![Processo](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.png)
+![Processo](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_v3.jpg)
 <span style="text-align: center;"><i>Imagem 5 - Processo de desenvolvimento</i></span>
 
-![Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.png)
+![Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.jpg)
 <span style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></span>
 
-![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.png)
+![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.jpg)
 <span style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></span>
+
+## 3.6 Detalhamento das Atividades
+
+### 3.6.1 Modelagem Requisitos
+
+#### 3.6.1.1 Entendimento do problema
+
+Essa atividade consiste no primeiro contato da equipe com a cliente, para entendimento do projeto e análise de viabilidade no contexto de Desenho de Software.
+
+**Papéis envolvidos:*
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:** 
+  -
+
+**Artefatos de saída:**
+  - Documento de visão (versão inicial).
+
+#### 3.6.1.2 Elicitar Requisitos (+):
+
+##### 3.6.1.2.1 Criar Questionário para entrevista
+Esta atividade consiste em criar um questionário para elicitação de requisitos. Onde o proposito é intentificar requisitos em alto e baixo nível como features e histórias de usuários do software proposto.
+
+**Papéis envolvidos:**
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:** 
+  - documento de visão(versão inicial)
+
+**Artefatos de saída:**
+  - questionário para levantamento de requisitos.
+
+##### 3.6.1.2.2 Planejar Entrevista
+
+Essa atividade consiste no planejamento da entrevista, onde serão considerados as variáveis necessárias para uma boa execução da entrevista, 
+
+**Papéis envolvidos:**
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:** 
+  - questionário para entrevista
+
+**Artefatos de saída:**
+  - planejamento da entrevista.
+
+##### 3.6.1.2.3 Realizar Entrevista
+
+Esta atividade consiste em realizar uma entrevista com a cliente afim de elicitar os requisitos do sistema através do questionário elaborado anteriormente. Esta entrevista tem por objetivo elicitar os requisitos em nível abstrato como as features e as histórias de usuários já em nível de implementação
+
+**Papéis envolvidos:**
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:** 
+  - Questionário para entrevista
+  - Planejamento da entrevista
+
+**Artefatos de saída:**
+  - Documento de visão (versão incremental).
+
+##### 3.6.1.2.4 Elicitar Requisitos não funcionais
+Esta atividade consiste em elicitar os requisitos de qualidade do sistema, utilizando o framework NFR.
+
+**Papéis envolvidos:**
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:**
+  - Documento de visão
+
+**Artefatos de saída:**
+  - Documento de Requisitos (NFR).
+
+##### 3.6.1.2.5 Aplicar 5W2H:
+
+Esa atividade consiste na criação de um plano de ação no qual o check-list do 5W3H possa da clareza na execução do projeto.
+
+**Papéis envolvidos:**
+  - Product Owner.
+  - Engenheiro de Software.
+
+**Artefatos de Entrada:** 
+  - Documento de Visão
+
+**Artefatos de saída:**
+  - Documento 5W3H
+
+##### 3.6.1.2.6 Aplicar I*:
+
+Esta atividade consiste em realizar uma modelagem intencional sobre as abstrações do software.
+
+**Papéis envolvidos:**
+  - Product Owner
+  - Engenheiro de Software
+
+**Artefatos de Entrada:** 
+  - Documento de visão, 5W3H
+
+**Artefatos de saída:**
+  - Modelagem I*
+
+### 3.6.2 Arquitetura e Design
+
+
+### 3.6.3 Time
+
+#### 3.6.1 Definir Backlog do produto
+
+#### 3.6.3.2 Planejar a Sprint (+): Esse subprocesso consiste em um conjunto de atividades cujo o objetivo é planejar o que será feito na sprint.
+ 
+##### 3.6.3.2.1 Priorizar histórias de usuários: 
+
+Esta atividade consiste em priorizar as histórias de usuários que serão implementadas na sprint e movê-las do backlog do produto para o backlog da sprint.
+ 
+**Papéis envolvidos:** 
+  - Product Owner; 
+
+**Artefatos de entrada:**
+  - Backlog do produto
+
+**Artefatos de saída:**
+  - Backlog da sprint.
+ 
+##### 3.6.3.2.2 Validar histórias de usuários: 
+
+Essa atividade consiste em validar as histórias selecionadas para a sprint. 
+
+**Papéis envolvidos:** 
+  - Product Owner  
+
+**Artefatos de entrada:**
+  - Backlog da sprint.
+
+**Artefatos de saída**
+  -
+ 
+##### 3.6.3.2.3 Refatorar histórias de usuários: 
+
+Essa atividade consiste em refatorar as histórias de usuários de acordo com as modificações solicitadas pelo P.O
+
+**Papéis envolvidos:** 
+  - Scrum Master
+  - Time; 
+
+**Artefatos de entrada:**
+  - Backlog da sprint
+
+**Artefatos de saída:**
+  - Backlog da sprint
+ 
+##### 3.6.3.2.4 Realizar planning poker: 
+
+Essa atividade consiste na técnica de priorização de user stories por meio de pontos.
+
+**Papéis envolvidos:** 
+  - Scrum Master
+  - Time; 
+
+**Artefatos de entrada:**
+  - Backlog de time.
+
+**Artefatos de saída:**
+  - 
+ 
+##### 3.6.3.2.5 Elaborar kanban: 
+
+Essa atividade consiste na elaboração do quadro controle de atividades da sprint (kanban).
+
+**Papéis envolvidos:** 
+  - Scrum Master;
+  - time; 
+
+**Artefatos de entrada:**
+  - Backlog da sprint.
+
+**Artefatos de saída:**
+  - Kanbam
+
+#### 3.6.3.3 Realizar Sprint (+):  Subprocesso de elaboração de uma sprint.
+
+##### 3.6.3.3.1 Criar burndown: 
+
+Essa atividade consiste no cálculo do burndown da equipe pelo Scrum Master.
+
+**Papéis envolvidos:**
+  - Scrum Master
+
+**Artefatos de entrada:**
+  - Kanban
+
+**Artefatos geradas:**
+    - Burndown.
+ 
+##### 3.6.3.3.2 Implementar histórias de usuários: 
+
+Essa atividade consiste na implementação de fato das histórias de usuários referentes a sprint.
+
+**Papéis envolvidos:**
+  - Time
+  - Scrum Master
+
+**Artefatos de entrada:**
+  - Backlog da sprint
+
+**Artefato de saída:**
+  - Product increment
+ 
+##### 3.6.3.3.3 Realizar reuniões diárias: 
+
+Essa atividade consiste nas reuniões diárias propostas pela metodologia ágil (Scrum) para sanar dúvidas e dificuldades, e acelerar o processo de desenvolvimento do produto.
+
+**Papéis envolvidos:**
+  - Time
+  - Scrum Master
+
+**Artefatos de entrada:**
+  -
+**Artefatos de saída:**
+  -
+ 
+##### 3.6.3.3.4 Realizar a revisão e retrospectiva da sprint: 
+
+Essa atividade consiste num rito da metodologia ágil (Scrum) de rever os pontos bons e ruins da sprint para melhorar e integrar mais a equipe de desenvolvimento, além da análise do que foi entregue por parte do P.O.
+
+Papéis envolvidos:
+  - Time
+  - Product Owner.
+  - Scrum Master.
+
+**Artefatos de Entrada**
+  -
+**Artefatos de saída:**
+  -
+--------------------------------------------------------------------------------------------------------
+
+#### 3.6.3.4 Gerar versão estável: 
+
+Essa atividade consiste no processo de integração de tudo que foi realizado na última sprint na versão estável incrementada do projeto.
+
+**Papéis envolvidos:** 
+  - Time.
+  - Scrum Master.
+
+**Artefatos gerados:**
+  - Versão estável.
+
+### 3.6.4 Gerencia de Configuração
+
+## 4 Referencias:
+
+Devmedia - metodologia-de-desenvolvimento-de-software - disponível em <http://www.devmedia.com.br/metodologia-de-desenvolvimento-de-software/1903>
+
+PUC Rio - Processos de Software - disponível em <http://www.les.inf.puc-rio.br/wiki/images/c/c7/PRDS2008-1_Modulo2.pdf>
+
+Scrum Guilde Disponível em: <http://www.scrumguides.org/scrum-guide.html>
+Desenvolvimento ágil - extreme programming: valores disponível em < http://www.desenvolvimentoagil.com.br/xp/valores/>
+
+Desenvolvimento ágil - extreme programming: papeis - disponível em <http://www.desenvolvimentoagil.com.br/xp/papeis/>
+
+Desenvolvimento ágil - extreme programming: programação em par - disponível em <http://www.desenvolvimentoagil.com.br/xp/praticas/programacao_par>
+
+Desenvolvimento ágil - extreme programming: tdd - disponível em <http://www.desenvolvimentoagil.com.br/xp/praticas/tdd/>
+
+Devmedia - extreme programmin: boas práticas - disponível em <http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
