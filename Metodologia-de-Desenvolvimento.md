@@ -9,7 +9,7 @@
 
 # 1.  Metodologias de desenvolvimento
 
-<p style="text-align: center;">Metodologias de desenvolvimento de software é uma maneira coerente e ordenada de se utilizar um conjunto de métodos para se desenvolver softwares, esses métodos são determinados por boas práticas adotadas em ciclos de  desenvolvimento de software.</p>
+<p style="text-align: justify;">Metodologias de desenvolvimento de software é uma maneira coerente e ordenada de se utilizar um conjunto de métodos para se desenvolver softwares, esses métodos são determinados por boas práticas adotadas em ciclos de  desenvolvimento de software.</p>
 <p style="text-align: center;">Nesta sessão vamos analisar as principais características do RUP, SCRUm e XP, os quais foram utilizados para desenvolver a metodologia de desenvolvimento híbrida do software proposto para este projeto.</p>
 
 ## 1.1 - Rational Unified Process (RUP) 
