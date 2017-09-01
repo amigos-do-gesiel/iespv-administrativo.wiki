@@ -10,10 +10,10 @@
 # NFR Framework
 O grafo SIG(Softgoal Interdependency Graph) é responsável pelo detalhamento dos requisitos não funcionais, desde seu nível mais abstrato, quando é captado com o processo de elicitação de requisitos , até sua possível solução e implementação no produto final. O grafo também auxilia da visualização das dependência dos requisitos e auxiliam os desenvolvedores a tomar as medidas necessárias para assegurar a qualidade do produto.
 
-![GrafoSIG2 ](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/grafo_sig_2.png)
+![GrafoSIG2 ](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/NFR/grafo_sig_2.jpg)
 <span style="text-align: center;"><i>Grafo SIG v2</i></span>
 
-[Clique aqui para ver a primeira versão do grafo SIG ](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/grafo_sig_1.png)
+[Clique aqui para ver a primeira versão do grafo SIG ](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/NFR/grafo_sig_1.png)
 <span style="text-align: center;"><i>Grafo SIG</i></span>
 
 
