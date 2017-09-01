@@ -240,7 +240,7 @@ Membros responsáveis pelo desenvolvimento e implementação da solução em sof
 <span style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></span>
 
 
-![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/Processo_desenho_mudancas.jpg)
+![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_mudancas.jpg)
 <span style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></span>
 
 ## 3.6 Detalhamento das Atividades
