@@ -2,28 +2,29 @@
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
 |20/08/2017|0.1| criação dos tópicos 1, 1.1 e seus subtopicos | Gesiel Freitas |
-|22/08/2017|0.2| criação do subtopico 1.3 | Gesiel Freitas| 
-|22/08/2017|0.2| criação do subtopico 2 | Gesiel Freitas| 
-|22/08/2017|0.2| criação dos tópicos 3.1, 3.3 e 4| Gesiel Freitas| 
+|22/08/2017|0.2| criação do subtopico 1.3 | Gesiel Freitas|
+|22/08/2017|0.2| criação do subtopico 2 | Gesiel Freitas|
+|22/08/2017|0.2| criação dos tópicos 3.1, 3.3 e 4| Gesiel Freitas|
 |24/08/2017|0.2| criação do tópico 3.6.2 | Anderson Silva |
+|27/09/2017|0.2.1| atualização do tópico 3.5 | Marco Kuroiva |
 
 # 1.  Metodologias de desenvolvimento
 
 <p style="text-align: justify;">Metodologias de desenvolvimento de software é uma maneira coerente e ordenada de se utilizar um conjunto de métodos para se desenvolver softwares, esses métodos são determinados por boas práticas adotadas em ciclos de  desenvolvimento de software.</p>
 <p style="text-align: center;">Nesta sessão vamos analisar as principais características do RUP, SCRUm e XP, os quais foram utilizados para desenvolver a metodologia de desenvolvimento híbrida do software proposto para este projeto.</p>
 
-## 1.1 - Rational Unified Process (RUP) 
+## 1.1 - Rational Unified Process (RUP)
 
 <p style="text-align: center;">O Rational Unified Process (RUP) é um processo da Engenharia de Software, o qual fornece uma abordagem disciplinada para distribuir tarefas e responsabilidades dentro de uma organização de desenvolvimento. Foi criado com o objetivo de garantir o desenvolvimento de software com alta qualidade, que atenda às necessidades de seus usuários finais, garantindo que os prazos e orçamentos previamente estabelecidos sejam atendidos. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
-<p style="text-align: center;">O RUP é centrado em criar e desenvolver modelos utilizando a UML (Unified Modeling Language) para documentar e produzir uma base de conhecimento comum para toda a equipe de desenvolvimento, aumentando a produtividade da equipe, fornecendo uma linguagem comum e uma visão comum de como o software deve ser desenvolvido. (fonte: IBM - Best Practices for Software Development Teams).</p> 
+<p style="text-align: center;">O RUP é centrado em criar e desenvolver modelos utilizando a UML (Unified Modeling Language) para documentar e produzir uma base de conhecimento comum para toda a equipe de desenvolvimento, aumentando a produtividade da equipe, fornecendo uma linguagem comum e uma visão comum de como o software deve ser desenvolvido. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
-**Principais características** 
-* Utiliza UML para Especificar, Modelar e Documentar Artefatos.(O.O Cunha) 
-* Iterativo e Incremental.(Kruchen) 
-* Dirigido por Casos de Usos.(O.O Cunha). 
-* Centrado na Arquitetura - Baseado em Componentes.(Rational Software Update). 
-* Focado em Tratamento de Riscos.(O.O Cunha). 
+**Principais características**
+* Utiliza UML para Especificar, Modelar e Documentar Artefatos.(O.O Cunha)
+* Iterativo e Incremental.(Kruchen)
+* Dirigido por Casos de Usos.(O.O Cunha).
+* Centrado na Arquitetura - Baseado em Componentes.(Rational Software Update).
+* Focado em Tratamento de Riscos.(O.O Cunha).
 * A qualidade é parte intrínseca do processo de produção.(Rational Software Update).
 
 <p style="text-align: center;">O RUP pode ser facilmente compreendido utilizando o diagrama de baleia como mostra a imagem a seguir.</p>
@@ -31,70 +32,70 @@
 
 <p style="text-align: center;">Como pode ser observado, na horizontal podem ser vistas as interações: Concepção, Elaboração, construção e transição. Já na vertical podem ser vistas as disciplinas: modelagem do negócio, requisitos, análise e projeto, implementação, testes, implantação, gerência de configuração e mudanças, gerência de projeto e por último ambiente.</p>
 
-### 1.1.1 Fases 
+### 1.1.1 Fases
 
-<p style="text-align: center;">Como já comentado anteriormente, o RUP possui quatro fases, cada uma com um objetivo diferente, porém todas com foco em gerar incrementos para o produto final de software.(Rational Software Update).</p> 
+<p style="text-align: center;">Como já comentado anteriormente, o RUP possui quatro fases, cada uma com um objetivo diferente, porém todas com foco em gerar incrementos para o produto final de software.(Rational Software Update).</p>
 
-#### 1.1.1.1 Fase Concepção 
+#### 1.1.1.1 Fase Concepção
 
 <p style="text-align: center;">Nesta fase define-se um caso de negócio para o sistema e limita o escopo do projeto. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
 ![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/concepcao.jpg)
 
-**A fase de concepção tem por objetivos:* 
-* Definir o escopo do software: 
-  * Visão do Projeto. 
-  * Definir os critérios de aceitação do produto final. 
+**A fase de concepção tem por objetivos:*
+* Definir o escopo do software:
+  * Visão do Projeto.
+  * Definir os critérios de aceitação do produto final.
   * O que faz parte e o que não faz parte do produto (Kruchten) .
-* Descobrir os casos de uso críticos ou cenários críticos de caso de uso (Kruchten). 
+* Descobrir os casos de uso críticos ou cenários críticos de caso de uso (Kruchten).
 * Estimar por alto o custo e o cronograma de todo o projeto:
-  * Estimar em detalhes os custos e cronograma da fase seguinte de Elaboração.(Kruchten). 
-* Levantar os potenciais riscos (Kruchten). 
+  * Estimar em detalhes os custos e cronograma da fase seguinte de Elaboração.(Kruchten).
+* Levantar os potenciais riscos (Kruchten).
 * Preparar o ambiente de suporte do projeto:  
   * Definir e preparar os processos e ferramentas a serem utilizados (O.O cunha).
-* Definir e, eventualmente, demonstrar com protótipos ao menos um candidato de arquitetura: 
-  * Avaliar alternativas de projeto. 
-  * Que componentes fazer, comprar ou reusar? (Kruchten). 
+* Definir e, eventualmente, demonstrar com protótipos ao menos um candidato de arquitetura:
+  * Avaliar alternativas de projeto.
+  * Que componentes fazer, comprar ou reusar? (Kruchten).
 
-#### 1.1.1.2 Fase Elaboração 
+#### 1.1.1.2 Fase Elaboração
 
 <p style="text-align: center;">A fase de Elaboração é a segunda fase a ser executada no RUP e tem por finalidade: Analisar o domínio do problema, definir a arquitetura e desenvolver o plano do projeto e eliminar os riscos. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
 ![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/elaboracao.jpg)
 
-**A fase de Elaboração tem por objetivos:** 
-* Capturar a maioria dos requisitos. 
-* Construir a arquitetura do sistema 
-  * Na forma de um executável (arquitetura executável) 
-  * Que demonstre a capacidade de esta arquitetura acomodar o resto do sistema. 
-* Produzir protótipos evolucionários ou descartáveis que eliminam riscos de 
-  * Requisitos ou projeto 
-  * Reusabilidade de componentes 
+**A fase de Elaboração tem por objetivos:**
+* Capturar a maioria dos requisitos.
+* Construir a arquitetura do sistema
+  * Na forma de um executável (arquitetura executável)
+  * Que demonstre a capacidade de esta arquitetura acomodar o resto do sistema.
+* Produzir protótipos evolucionários ou descartáveis que eliminam riscos de
+  * Requisitos ou projeto
+  * Reusabilidade de componentes
   * Viabilidade técnica (Kruchten).
 
-#### 1.1.1.3 Fase Construção 
+#### 1.1.1.3 Fase Construção
 
 <p style="text-align: center;">Durante a fase de construção, é desenvolvido e testado todos os recursos do sistema restantes. Esta fase é conhecida como sendo um processo de fabricação onde o produto final é um software funcional. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
 ![concepcao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/construcao.jpg)
 
-**A fase de Construção tem por objetivos:** 
-* Produzir a versão para beta-testes 
-* A ênfase é na produção de um software operacional 
-* Envolve análise, projeto e implementação dos requisitos levantados na Elaboração 
+**A fase de Construção tem por objetivos:**
+* Produzir a versão para beta-testes
+* A ênfase é na produção de um software operacional
+* Envolve análise, projeto e implementação dos requisitos levantados na Elaboração
   * Pelo menos 80% dos casos de uso foram levantados (identificados) e entendidos durante a Elaboração
-  * A Construção finaliza o sistema, atingindo 100% das funcionalidades implementadas. (Kruchten). 
+  * A Construção finaliza o sistema, atingindo 100% das funcionalidades implementadas. (Kruchten).
 
-#### 1.1.1.4 Fase Transição 
+#### 1.1.1.4 Fase Transição
 <p style="text-align: center;">Durante a fase de transição o produto de software sai do ambiente de desenvolvimento e vai para o de produção para uso dos usuários finais, nesta fase espera-se feedback para corrigir erros e lançar atualizações. (fonte: IBM - Best Practices for Software Development Teams).</p>
 
 ![Transicao.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/transicao.jpg)
 
-**A fase de Transição tem por objetivos:** 
-* Validar o sistema em relação às expectativas dos usuários. 
-* Beta testes e operacionalização do software. 
-* Conversão de dados. 
-* Treinamento de usuários. 
+**A fase de Transição tem por objetivos:**
+* Validar o sistema em relação às expectativas dos usuários.
+* Beta testes e operacionalização do software.
+* Conversão de dados.
+* Treinamento de usuários.
 * Correção de erros, pequenas melhorias, pequenos ajustes. (Kruchten).
 
 ## 1.2 SCRUM	 
@@ -206,7 +207,7 @@ Um processo de desenvolvimento é um conjunto de passos ordenados e executados q
 
 ## 3.1 Nível Modelagem de  Requisitos
 
-Este nível tem o objetivo de entendimento do problema, análise da viabilidade, e elicitação dos requisitos do software. Uma vez que esta etapa for concluída, mesma poderá sofrer mudanças e estas podem ser detectadas em qualquer fase do projeto uma vez que a gerência de mudanças é executada em todo o processo. 
+Este nível tem o objetivo de entendimento do problema, análise da viabilidade, e elicitação dos requisitos do software. Uma vez que esta etapa for concluída, mesma poderá sofrer mudanças e estas podem ser detectadas em qualquer fase do projeto uma vez que a gerência de mudanças é executada em todo o processo.
 
 ## 3.2 Arquitetura e design
 Este nível tem o objetivo de determinar as atividades no nível de arquitetura e design do projeto determinando as atividades e os artefatos necessários para um bom entendimento da arquitetura do software como um todo, determinar o plano de gerenciamento de configuração e de qualidade assim como o diagrama de classes.
@@ -240,6 +241,11 @@ Membros responsáveis pelo desenvolvimento e implementação da solução em sof
 ![Elicitar Requisitos](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/elicitar_requisitos.jpg)
 <span style="text-align: center;"><i>Imagem 6 - Subprocesso elicitar requisitos</i></span>
 
+![Planejar Sprint](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_planejar_sprint.jpg)
+<span style="text-align: center;"><i>Imagem 7 - Planejar Sprint</i></span>
+
+![Realizar Sprint ](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_realizar_sprint.jpg)
+<span style="text-align: center;"><i>Imagem 8 - Realizar Sprint</i></span>
 
 ![Gerendia de Mudanças](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/processo/processo_desenho_mudancas.jpg)
 <span style="text-align: center;"><i>Imagem 9 - Subprocesso Gerencia de mudanças</i></span>
@@ -256,7 +262,7 @@ Essa atividade consiste no primeiro contato da equipe com a cliente, para entend
   - Product Owner.
   - Engenheiro de Software.
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   -
 
 **Artefatos de saída:**
@@ -271,7 +277,7 @@ Esta atividade consiste em criar um questionário para elicitação de requisito
   - Product Owner.
   - Engenheiro de Software.
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   - documento de visão(versão inicial)
 
 **Artefatos de saída:**
@@ -279,13 +285,13 @@ Esta atividade consiste em criar um questionário para elicitação de requisito
 
 ##### 3.6.1.2.2 Planejar Entrevista
 
-Essa atividade consiste no planejamento da entrevista, onde serão considerados as variáveis necessárias para uma boa execução da entrevista, 
+Essa atividade consiste no planejamento da entrevista, onde serão considerados as variáveis necessárias para uma boa execução da entrevista,
 
 **Papéis envolvidos:**
   - Product Owner.
   - Engenheiro de Software.
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   - questionário para entrevista
 
 **Artefatos de saída:**
@@ -299,7 +305,7 @@ Esta atividade consiste em realizar uma entrevista com a cliente afim de elicita
   - Product Owner.
   - Engenheiro de Software.
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   - Questionário para entrevista
   - Planejamento da entrevista
 
@@ -327,7 +333,7 @@ Esa atividade consiste na criação de um plano de ação no qual o check-list d
   - Product Owner.
   - Engenheiro de Software.
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   - Documento de Visão
 
 **Artefatos de saída:**
@@ -341,7 +347,7 @@ Esta atividade consiste em realizar uma modelagem intencional sobre as abstraç�
   - Product Owner
   - Engenheiro de Software
 
-**Artefatos de Entrada:** 
+**Artefatos de Entrada:**
   - Documento de visão, 5W3H
 
 **Artefatos de saída:**
@@ -351,10 +357,10 @@ Esta atividade consiste em realizar uma modelagem intencional sobre as abstraç�
 
 #### 3.6.2.1 Definição do processo
 
-Essa atividade consiste em elaborar o processo de desenvolvimento do software, englobando todas as fases do projeto, desde níveis mais baixos onde foram levantado requisitos até níveis mais altos onde esses requisitos são implementados em histórias de usuário. 
+Essa atividade consiste em elaborar o processo de desenvolvimento do software, englobando todas as fases do projeto, desde níveis mais baixos onde foram levantado requisitos até níveis mais altos onde esses requisitos são implementados em histórias de usuário.
 
-**Papéis envolvidos:** 
-  - Product Owner; 
+**Papéis envolvidos:**
+  - Product Owner;
   - Engenheiro de Software;
 
 **Artefatos de entrada:**
@@ -367,8 +373,8 @@ Essa atividade consiste em elaborar o processo de desenvolvimento do software, e
 
 Atividade visa elaborar o documento de visão, documento essencial para definir escopo do projeto.
 
-**Papéis envolvidos:** 
-  - Todos stakeholders; 
+**Papéis envolvidos:**
+  - Todos stakeholders;
 
 **Artefatos de entrada:**
   - Não possui.
@@ -379,12 +385,12 @@ Atividade visa elaborar o documento de visão, documento essencial para definir 
 #### 3.6.2.3 Elaborar plano de qualidade
 
 
-#### 3.6.2.4 Elaborar plano de gerência de configuração 
+#### 3.6.2.4 Elaborar plano de gerência de configuração
 
 Atividade onde são definidas práticas de desenvolvimento como controle de versão, controle de mudanças e auditorias das configurações.
 
-**Papéis envolvidos:** 
-  - Engenheiro de Software. 
+**Papéis envolvidos:**
+  - Engenheiro de Software.
 
 **Artefatos de entrada:**
   - Não possui.
@@ -392,12 +398,12 @@ Atividade onde são definidas práticas de desenvolvimento como controle de vers
 **Artefatos de saída:**
   - Planos de gerência de configuração de software.
 
-#### 3.6.2.5 Diagrama de classes 
+#### 3.6.2.5 Diagrama de classes
 
 Atividade para ela elaboração do diagrama de classes. Documento arquitetural essencial que para execução do projeto. Destacado por sua importância.
 
-**Papéis envolvidos:** 
-  - Engenheiro de Software. 
+**Papéis envolvidos:**
+  - Engenheiro de Software.
 
 **Artefatos de entrada:**
   - Não possui.
@@ -405,12 +411,12 @@ Atividade para ela elaboração do diagrama de classes. Documento arquitetural e
 **Artefatos de saída:**
   - Diagrama de classes.
 
-#### 3.6.2.6 Definir arquitetura 
+#### 3.6.2.6 Definir arquitetura
 
 Atividade que define decisões arquiteturais do desenvolvimento do software, captura e transmite as decisões arquiteturas significativas que foram tomadas em relação ao sistema e como esse funciona e sua integração entre partes.
 
-**Papéis envolvidos:** 
-  - Engenheiro de Software. 
+**Papéis envolvidos:**
+  - Engenheiro de Software.
 
 **Artefatos de entrada:**
   - Diagrama de classe.
@@ -418,7 +424,7 @@ Atividade que define decisões arquiteturais do desenvolvimento do software, cap
 **Artefatos de saída:**
   - Documento de arquitetura.
 
-#### 3.6.2.7 Diagrama de atividades 
+#### 3.6.2.7 Diagrama de atividades
 
 **Papéis envolvidos:**  
 
@@ -426,7 +432,7 @@ Atividade que define decisões arquiteturais do desenvolvimento do software, cap
 
 **Artefatos de saída:**
 
-#### 3.6.2.8 Contrato de operações 
+#### 3.6.2.8 Contrato de operações
 
 **Papéis envolvidos:**  
 
@@ -440,25 +446,25 @@ Atividade que define decisões arquiteturais do desenvolvimento do software, cap
 #### 3.6.1 Definir Backlog do produto
 
 #### 3.6.3.2 Planejar a Sprint (+): Esse subprocesso consiste em um conjunto de atividades cujo o objetivo é planejar o que será feito na sprint.
- 
-##### 3.6.3.2.1 Priorizar histórias de usuários: 
+
+##### 3.6.3.2.1 Priorizar histórias de usuários:
 
 Esta atividade consiste em priorizar as histórias de usuários que serão implementadas na sprint e movê-las do backlog do produto para o backlog da sprint.
- 
-**Papéis envolvidos:** 
-  - Product Owner; 
+
+**Papéis envolvidos:**
+  - Product Owner;
 
 **Artefatos de entrada:**
   - Backlog do produto
 
 **Artefatos de saída:**
   - Backlog da sprint.
- 
-##### 3.6.3.2.2 Validar histórias de usuários: 
 
-Essa atividade consiste em validar as histórias selecionadas para a sprint. 
+##### 3.6.3.2.2 Validar histórias de usuários:
 
-**Papéis envolvidos:** 
+Essa atividade consiste em validar as histórias selecionadas para a sprint.
+
+**Papéis envolvidos:**
   - Product Owner  
 
 **Artefatos de entrada:**
@@ -466,42 +472,42 @@ Essa atividade consiste em validar as histórias selecionadas para a sprint.
 
 **Artefatos de saída**
   -
- 
-##### 3.6.3.2.3 Refatorar histórias de usuários: 
+
+##### 3.6.3.2.3 Refatorar histórias de usuários:
 
 Essa atividade consiste em refatorar as histórias de usuários de acordo com as modificações solicitadas pelo P.O
 
-**Papéis envolvidos:** 
+**Papéis envolvidos:**
   - Scrum Master
-  - Time; 
+  - Time;
 
 **Artefatos de entrada:**
   - Backlog da sprint
 
 **Artefatos de saída:**
   - Backlog da sprint
- 
-##### 3.6.3.2.4 Realizar planning poker: 
+
+##### 3.6.3.2.4 Realizar planning poker:
 
 Essa atividade consiste na técnica de priorização de user stories por meio de pontos.
 
-**Papéis envolvidos:** 
+**Papéis envolvidos:**
   - Scrum Master
-  - Time; 
+  - Time;
 
 **Artefatos de entrada:**
   - Backlog de time.
 
 **Artefatos de saída:**
-  - 
- 
-##### 3.6.3.2.5 Elaborar kanban: 
+  -
+
+##### 3.6.3.2.5 Elaborar kanban:
 
 Essa atividade consiste na elaboração do quadro controle de atividades da sprint (kanban).
 
-**Papéis envolvidos:** 
+**Papéis envolvidos:**
   - Scrum Master;
-  - time; 
+  - time;
 
 **Artefatos de entrada:**
   - Backlog da sprint.
@@ -511,7 +517,7 @@ Essa atividade consiste na elaboração do quadro controle de atividades da spri
 
 #### 3.6.3.3 Realizar Sprint (+):  Subprocesso de elaboração de uma sprint.
 
-##### 3.6.3.3.1 Criar burndown: 
+##### 3.6.3.3.1 Criar burndown:
 
 Essa atividade consiste no cálculo do burndown da equipe pelo Scrum Master.
 
@@ -523,8 +529,8 @@ Essa atividade consiste no cálculo do burndown da equipe pelo Scrum Master.
 
 **Artefatos geradas:**
     - Burndown.
- 
-##### 3.6.3.3.2 Implementar histórias de usuários: 
+
+##### 3.6.3.3.2 Implementar histórias de usuários:
 
 Essa atividade consiste na implementação de fato das histórias de usuários referentes a sprint.
 
@@ -537,8 +543,8 @@ Essa atividade consiste na implementação de fato das histórias de usuários r
 
 **Artefato de saída:**
   - Product increment
- 
-##### 3.6.3.3.3 Realizar reuniões diárias: 
+
+##### 3.6.3.3.3 Realizar reuniões diárias:
 
 Essa atividade consiste nas reuniões diárias propostas pela metodologia ágil (Scrum) para sanar dúvidas e dificuldades, e acelerar o processo de desenvolvimento do produto.
 
@@ -550,8 +556,8 @@ Essa atividade consiste nas reuniões diárias propostas pela metodologia ágil 
   -
 **Artefatos de saída:**
   -
- 
-##### 3.6.3.3.4 Realizar a revisão e retrospectiva da sprint: 
+
+##### 3.6.3.3.4 Realizar a revisão e retrospectiva da sprint:
 
 Essa atividade consiste num rito da metodologia ágil (Scrum) de rever os pontos bons e ruins da sprint para melhorar e integrar mais a equipe de desenvolvimento, além da análise do que foi entregue por parte do P.O.
 
@@ -566,11 +572,11 @@ Essa atividade consiste num rito da metodologia ágil (Scrum) de rever os pontos
   -
 --------------------------------------------------------------------------------------------------------
 
-#### 3.6.3.4 Gerar versão estável: 
+#### 3.6.3.4 Gerar versão estável:
 
 Essa atividade consiste no processo de integração de tudo que foi realizado na última sprint na versão estável incrementada do projeto.
 
-**Papéis envolvidos:** 
+**Papéis envolvidos:**
   - Time.
   - Scrum Master.
 
@@ -599,4 +605,3 @@ Devmedia - extreme programmin: boas práticas - disponível em <http://www.devme
 Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>. Acesso em 3 de agosto de 2017.
 
 Scrim Guilde. Disponível em: <http://www.scrumguides.org/scrum-guide.html>. Acesso em 3 de agosto de 2017.
-
