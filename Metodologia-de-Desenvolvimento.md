@@ -1,10 +1,11 @@
 ### Histórico de Versão
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
-|20/08/2017|0.1| creação dos tópicos 1, 1.1 e seus subtopicos | Gesiel Freitas |
-|22/08/2017|0.2| creação do subtopico 1.3 | Gesiel Freitas| 
-|22/08/2017|0.2| creação do subtopico 2 | Gesiel Freitas| 
-|22/08/2017|0.2| creação dos tópicos 3.1, 3.3 e 4| Gesiel Freitas| 
+|20/08/2017|0.1| criação dos tópicos 1, 1.1 e seus subtopicos | Gesiel Freitas |
+|22/08/2017|0.2| criação do subtopico 1.3 | Gesiel Freitas| 
+|22/08/2017|0.2| criação do subtopico 2 | Gesiel Freitas| 
+|22/08/2017|0.2| criação dos tópicos 3.1, 3.3 e 4| Gesiel Freitas| 
+|24/08/2017|0.2| criação do tópico 3.6.2 | Anderson Silva |
 
 # 1.  Metodologias de desenvolvimento
 
@@ -347,6 +348,51 @@ Esta atividade consiste em realizar uma modelagem intencional sobre as abstraç�
   - Modelagem I*
 
 ### 3.6.2 Arquitetura e Design
+
+#### 3.6.2.1 Definição do processo
+
+Essa atividade consiste em elaborar o processo de desenvolvimento do software, englobando todas as fases do projeto, desde níveis mais baixos onde foram levantado requisitos até níveis mais altos onde esses requisitos são implementados em histórias de usuário. 
+
+**Papéis envolvidos:** 
+  - Product Owner; 
+  - Engenheiro de Software;
+
+**Artefatos de entrada:**
+  - Não possui.
+
+**Artefatos de saída:**
+  - Processo modelado na ferramenta.
+
+#### 3.6.2.2 Elaborar Visão
+
+Atividade visa elaborar o documento de visão, documento essencial para definir escopo do projeto.
+
+**Papéis envolvidos:** 
+  - Todos stakeholders; 
+
+**Artefatos de entrada:**
+  - Não possui.
+
+**Artefatos de saída:**
+  - Documento de visão.
+
+#### 3.6.2.1 Elaborar plano de qualidade
+
+
+#### 3.6.2.2 Elaborar plano de gerência de configuração 
+
+Atividade onde são definidas práticas de desenvolvimento como controle de versão, controle de mudanças e auditorias das configurações.
+
+**Papéis envolvidos:** 
+  - Engenheiro de Software. 
+
+**Artefatos de entrada:**
+  - Não possui.
+
+**Artefatos de saída:**
+  - Planos de gerência de configuração de software.
+
+
 
 
 ### 3.6.3 Time
