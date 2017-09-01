@@ -469,14 +469,14 @@ Essa atividade consiste nas reuniões diárias propostas pela metodologia ágil 
 
 Essa atividade consiste num rito da metodologia ágil (Scrum) de rever os pontos bons e ruins da sprint para melhorar e integrar mais a equipe de desenvolvimento, além da análise do que foi entregue por parte do P.O.
 
-Papéis envolvidos:
+**Papéis envolvidos:**
   - Time
   - Product Owner.
   - Scrum Master.
 
 **Artefatos de Entrada**
   -
-**Artefatos de saída:**
+**Artefatos de saída**
   -
 --------------------------------------------------------------------------------------------------------
 
