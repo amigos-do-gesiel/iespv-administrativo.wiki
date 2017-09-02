@@ -6,15 +6,15 @@
 
 ## **Engenharia de Requisitos**
 * [Documento de Visão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Vis%C3%A3o)
-* [5W2H](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/5W2H)
 * [Entrevista](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Entrevista)
-* [NFR](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Non-Functional-Requirements)
+* [Rich Picture](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Rich-Picture)
+* [5W2H](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/5W2H)
 * [Diagrama de Causa-Efeito](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Diagrama-de-Causa-Efeito)
 * [Modelagem I*](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Modelagem-I*)
-* [Rich Picture](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Rich-Picture)
+* [NFR](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Non-Functional-Requirements)
 * [Gerenciamento de Requisitos](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Gerenciamento-de-Requisitos)
 
-## **Processo**
+## **Metodologia**
 * [Metodologia de Desenvolvimento](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Metodologia-de-Desenvolvimento)
 
 ## **Gerência de Projeto**
@@ -24,5 +24,6 @@
 
 ## **Arquitetura e Design**
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/)
+* [Diagrama de Atividades](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Diagrama-de-Atividades)
 * [Contrato de Operações](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Contrato-de-Operações)
 * [Documento de Arquitetura](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Arquitetura)
