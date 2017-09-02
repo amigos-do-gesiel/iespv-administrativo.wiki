@@ -198,7 +198,8 @@ As	histórias são um descritivo claro do ponto de vista de um stakeholder do pr
 
 # 2. Justificativa da Abordagem
 
-ciclo de vida adotado no projeto
+## Ciclo de vida adotado no projeto
+
 	Este projeto adotará um ciclo de vida híbrido onde utilizará de artefatos do RUP, SCRUM e do XP, assim como boas práticas dos mesmos para um melhor aproveitamento dos recursos disponíveis;
 
 # 3. Processo de desenvolvimento
@@ -207,7 +208,7 @@ Um processo de desenvolvimento é um conjunto de passos ordenados e executados q
 
 ## 3.1 Nível Modelagem de  Requisitos
 
-Este nível tem o objetivo de entendimento do problema, análise da viabilidade, e elicitação dos requisitos do software. Uma vez que esta etapa for concluída, mesma poderá sofrer mudanças e estas podem ser detectadas em qualquer fase do projeto uma vez que a gerência de mudanças é executada em todo o processo.
+Este nível tem o objetivo de entendimento do problema, análise da viabilidade, e elicitação dos requisitos do software. Uma vez que esta etapa for concluída, a mesma poderá sofrer mudanças e estas podem ser detectadas em qualquer fase do projeto uma vez que a gerência de mudanças é executada em todo o processo.
 
 ## 3.2 Arquitetura e design
 Este nível tem o objetivo de determinar as atividades no nível de arquitetura e design do projeto determinando as atividades e os artefatos necessários para um bom entendimento da arquitetura do software como um todo, determinar o plano de gerenciamento de configuração e de qualidade assim como o diagrama de classes.
@@ -384,6 +385,17 @@ Atividade visa elaborar o documento de visão, documento essencial para definir 
 
 #### 3.6.2.3 Elaborar plano de qualidade
 
+O plano de qualidade é um documento que especifica como sera abordada a questão da qualidade do produto, abordando nossa estratégia de métricas para garantir que os objetivos sejam alcançados.  
+
+**Papéis envolvidos:**
+  - Engenheiro de Software.
+  - Product Owner.
+
+**Artefatos de entrada:**
+  - Não possui.
+
+**Artefatos de saída:**
+  - Plano de gerenciamento de qualidade.
 
 #### 3.6.2.4 Elaborar plano de gerência de configuração
 
@@ -426,20 +438,35 @@ Atividade que define decisões arquiteturais do desenvolvimento do software, cap
 
 #### 3.6.2.7 Diagrama de atividades
 
+Atividade que visa detalhar o fluxo de operações realizadas pelo software. Oferecendo uma visão dinâmica da aplicação. 
+
 **Papéis envolvidos:**  
 
+  - Todos stakeholders
+
 **Artefatos de entrada:**
+ 
+ - Documento de arquitetura
 
 **Artefatos de saída:**
+
+  - Diagrama de atividades
 
 #### 3.6.2.8 Contrato de operações
 
+Documento que tem como objetivo um entendimento macro das operações do sistema, policiando os estados alterados.  
+
 **Papéis envolvidos:**  
+
+  - Arquiteto de software
 
 **Artefatos de entrada:**
 
+  - Documento de arquitetura
+ 
 **Artefatos de saída:**
-
+ 
+  - Contrato de operações
 
 ### 3.6.3 Time
 
