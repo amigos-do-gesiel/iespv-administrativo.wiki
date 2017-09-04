@@ -50,7 +50,7 @@
   - nome, valor da doação, endereço de coleta da doação.
 
 ### 10. Como pode ser melhorada o conhecimento sobre o doador usando o sistema?
-  -Lembrar informações pessoais dos doadores, como data de aniversário, para envio de lembranças, etc. Controle dos doadores em ativos e inativos.
+  - Lembrar informações pessoais dos doadores, como data de aniversário, para envio de lembranças, etc. Controle dos doadores em ativos e inativos.
   - Campo de observações sobre os doadores.	
   - Data de início de doações. ( Desde quando é um doador...)
 
@@ -73,10 +73,10 @@
   - Informações dos doadores somente
 
 ### 16. Quais informações precisam estar disponíveis para os motoboys?
-	- Informações constates no recibo: nome, endereço da coleta da doação, valor da doação.
+  - Informações constates no recibo: nome, endereço da coleta da doação, valor da doação.
 
 ### 17. Quais informações o contador precisa?( os profissionais precisam para exercer suas funcoes)
-	- Mesma do motoboy, as constantes no recibo
+  - Mesma do motoboy, as constantes no recibo
 
 ### 18. O que o cliente pode pedir/precisar após realizar uma doação?
   - Recibo da doação dele.
