@@ -6,6 +6,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |30 de agosto de 2017| 0.1| Criação do documento e justificaticas da elaboração| Caio Nunes|
 |03 de setembro de 2017| 0.2| Adição das atividades de doação| Jeferson Alves|
+|03 de setembro de 2017| 0.3 | Adição das atividades de usuários | Anderson Silva |
 
 ## 1. Introdução
 
@@ -30,6 +31,15 @@ Atividade para alterar dados de uma doação para um determinado doador. Para es
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/atualizar-doacao.jpg)
 
+### 3.4. Monitoramento de login
+Atividade que policia acesso dos usuários. Para essa atividade é necessária que o administrador libere o acesso ao usuário.
+
+![imagem](https://imgur.com/GCaFfeD.png)
+
+### 3.4. Cadastro de usuários
+Atividade em que um administrador cadastra um usuário.
+
+![](https://imgur.com/VzbLtgK.png)
 
 ## Referências Bibliográficas
 
