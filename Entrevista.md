@@ -62,8 +62,8 @@
   - O sistema tera restrição de login para as telefonistas, os quais vão funcionar por liberação e bloqueio
 
 ### 13. As funcionalidades do sistema variam de acordo com o usuário?
-  -Secretario: Somente funcionalidades para captar recursos para o instituto.
-  -Administrador: Acesso total ao sistema.
+  - Secretario: Somente funcionalidades para captar recursos para o instituto.
+  - Administrador: Acesso total ao sistema.
 
 ### 14. O sistema terá alguma capacidade de comunicação com os clientes?
   - Envio de mensagems de agradecimento e de feliz aniversário.
