@@ -4,7 +4,7 @@
 
 |    Data    |  Versão |        Descrição       |        Autor(es)          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|30 de agosto de 2017| 0.1| Criação do documento e justificaticas da elaboração| Caio Nunes|
+|30 de agosto de 2017| 0.1| Criação do documento e justificativas da elaboração| Caio Nunes|
 |03 de setembro de 2017| 0.2| Adição das atividades de doação| Jeferson Alves|
 |03 de setembro de 2017| 0.3 | Adição das atividades de usuários | Anderson Silva |
 |03 de setembro de 2017|0.4 | Adição das atividades de dadores | Caio Nunes |
@@ -52,8 +52,8 @@ Atividade referente a ativação dos doadores no sistema, no contexto de serem d
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/ativar-doador.png)
 
-### 3.7. Ativar doador
-Atividade referente a desaativação dos doadores no sistema, no contexto de não serem doadores ativos no momento.
+### 3.7. Desativar doador
+Atividade referente a desativação dos doadores no sistema, no contexto de não serem doadores ativos no momento.
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/desativar-doador.png)
 
