@@ -6,6 +6,7 @@
 
 ## **Engenharia de Requisitos**
 >* [Documento de Visão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Vis%C3%A3o)
+>* [Planejamento da Entrevista](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Planejamento-da-Entrevista)
 >* [Entrevista](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Entrevista)
 >* [Rich Picture](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Rich-Picture)
 >* [5W2H](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/5W2H)
@@ -13,6 +14,7 @@
 >* [Modelagem I*](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Modelagem-I*)
 >* [NFR](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Non-Functional-Requirements)
 >* [Gerenciamento de Requisitos](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Gerenciamento-de-Requisitos)
+>* [Backlog de Produto](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Backlog-do-Produto)
 
 ## **Metodologia**
 >* [Metodologia de Desenvolvimento](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Metodologia-de-Desenvolvimento)
