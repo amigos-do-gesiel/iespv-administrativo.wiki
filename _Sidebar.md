@@ -6,6 +6,7 @@
 
 ## **Engenharia de Requisitos**
 >* [Documento de Visão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Vis%C3%A3o)
+>* [Planejamento da Entrevista](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Planejamento-da-Entrevista)
 >* [Entrevista](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Entrevista)
 >* [Rich Picture](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Rich-Picture)
 >* [5W2H](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/5W2H)
