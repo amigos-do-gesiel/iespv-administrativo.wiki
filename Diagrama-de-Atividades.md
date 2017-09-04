@@ -7,6 +7,7 @@
 |30 de agosto de 2017| 0.1| Criação do documento e justificaticas da elaboração| Caio Nunes|
 |03 de setembro de 2017| 0.2| Adição das atividades de doação| Jeferson Alves|
 |03 de setembro de 2017| 0.3 | Adição das atividades de usuários | Anderson Silva |
+|03 de setembro de 2017|0.4 | Adição das atividades de dadores | Caio Nunes |
 
 ## 1. Introdução
 
@@ -41,6 +42,25 @@ Atividade em que um administrador cadastra um usuário.
 
 ![](https://imgur.com/VzbLtgK.png)
 
+### 3.5. Cadastrar doador
+Atividade referente ao cadastro dos doadores no sistema.
+
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/cadastrar-doador.png)
+
+### 3.6. Ativar doador
+Atividade referente a ativação dos doadores no sistema, no contexto de serem doadores ativos no momento.
+
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/ativar-doador.png)
+
+### 3.7. Ativar doador
+Atividade referente a desaativação dos doadores no sistema, no contexto de não serem doadores ativos no momento.
+
+![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/atividades/desativar-doador.png)
+
 ## Referências Bibliográficas
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+* http://www.ateomomento.com.br/uml-diagrama-de-atividades/
+
+* https://pt.wikipedia.org/wiki/Diagrama_de_atividade
