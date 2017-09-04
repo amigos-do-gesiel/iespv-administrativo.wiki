@@ -7,12 +7,15 @@
 |24 de agosto de 2017| 0.1| Criação do documento, definição e elaboração do GQM| Marco Kuroiva|
 |24 de agosto de 2017  | 0.2 | Ferramentas de qualidade, revisão do plano GQM | Caio Nunes |
 |25 de agosto de 2017 | 0.3 | Refinamento das métricas determinadas | Caio Nunes |
-
+|04 de setembro de 2017| 0.4 |Introdução ao GQM e correçoes de ferramentas|Ulysses Lara|
 ## Introdução
 
 Este documento visa o planejamento de aplicação de técnicas de medição para a garantia da qualidade do produto final. Para realização de medições efetivas dentro do contexto de software, a seleção das métricas, forma de coleta e ferramentas são parte fundamental. Diante disso, a equipe de Desenho de Software optou por utilizar o GQM (Goal-Question-Metric) como abordagem.
 
 ## GQM
+
+A abordagem empregada no GQM tem a finalidade de medir para melhorar, onde ele se propõe a definir objetivos para o projeto e quebra-los em questões e por último chegar a parte menos abstraída das métricas a serem coletadas.  Quando executado de maneira correta o GQM da ao projeto uma visão geral dos embargos no caminho dos objetivos do seu projeto.
+
 Para a definição e seleção das métricas, a abordagem GQM (Goal-Question-Metric) propõe um modelo de medição com três níveis:
 * Nível Conceitual (Goal - Objetivo): Define-se um objetivo à um objeto, que pode ser um produto, processo ou recurso.
 * Nível Operacional (Question - Pergunta): De cada objetivo, derivam-se questões, que tentam caracterizar o objetivo a partir de determinado ponto de vista.
@@ -101,8 +104,8 @@ Q1 - O código está manutenível?
 ## Ferramentas
 
 Para análise das métricas estabelecidas no plano GQM, foram selecionadas as seguintes ferramentas:
-* pytest, pytest-cov: Ferramenta da linguagem de programação python utilizada para criação de testes unitários.
-* pep8: Folha de estilo padrão da linguagem python, para avaliação das boas práticas de programação da mesma.
+* pytest, pytest-cov, pytest-django: Ferramenta da linguagem de programação python utilizada para criação de testes unitários.
+* flake8: Folha de estilo padrão da linguagem python, para avaliação das boas práticas de programação da mesma.
 * PyFlakes: Ferramenta para análise estática de código que detecta erros anti-patterns e erros lógicos.
 * Codepaths: Ferramenta para análise de complexidade ciclomática do código.
 
