@@ -17,3 +17,4 @@ O uso do rich picture nesse projeto, está para corroborar a compreensão da equ
 ## 2 - Representação em alto nível do contexto
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/rich-picture.jpg)
+[image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/rich-picture.jpg)
