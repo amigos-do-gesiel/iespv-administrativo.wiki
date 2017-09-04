@@ -53,10 +53,12 @@ A arquitetura proposta tem como objetivo promover facilidade e flexibilidade par
 
 # 5 - Visão Lógica
 
-A plataforma do Instituto Pró-Vidas utiliza como base o MTV, apesar da variedade dos usuários todos terão acesso ao site por meio de um navegador web, ao acessar a página ele deverão ter contato com a view que irá executar todas as ações lógicas para desempenhar a função da aplicação web.
+A plataforma do Instituto Pró-Vidas utiliza como base o MTV, apesar da variedade dos usuários ser baixa todos terão acesso ao site por meio de um navegador web, ao acessar a página ele deverão ter contato com a view que irá executar todas as ações lógicas para desempenhar a função da aplicação web.
 
 ## 5.1 - Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-(inserir diagrama de classe)
+![diagram_class_v3.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/diagram_class_v3.png)
+
+[diagram_class_v2.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/diagram_class_v2.png)
 
 # 6 - Visão de Implementação
 
