@@ -102,7 +102,8 @@ fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
 
 # 7 - Visão de Caso de Uso
-(Link para doc de caso de uso)
+
+[Backlog do Produto](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Backlog-do-Produto)
 
 # 8 - Tamanho e Desempenho
 
