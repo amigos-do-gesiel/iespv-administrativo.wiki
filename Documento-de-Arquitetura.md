@@ -49,7 +49,8 @@ A arquitetura proposta tem como objetivo promover facilidade e flexibilidade par
 * Conexão com a internet
 
 # 4 - Backlog do produto
-(link para o backlog)
+
+[Backlog do Produto](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Backlog-do-Produto)
 
 # 5 - Visão Lógica
 
@@ -103,7 +104,6 @@ fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
 # 7 - Visão de Caso de Uso
 
-[Backlog do Produto](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Backlog-do-Produto)
 
 # 8 - Tamanho e Desempenho
 
