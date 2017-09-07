@@ -21,7 +21,8 @@ Figura 1 - Representação do MTV.
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/django-mtv.png)
 
-FONTE : Blog easylearning
+Fonte: Implementing MTV model in Python Django - EasyLearning<sup>1</sup>
+
 
 
 ## 2.1 - Model
@@ -57,7 +58,8 @@ A arquitetura proposta tem como objetivo promover facilidade e flexibilidade par
 A plataforma do Instituto Pró-Vidas utiliza como base o MTV, apesar da variedade dos usuários ser baixa todos terão acesso ao site por meio de um navegador web, ao acessar a página ele deverão ter contato com a view que irá executar todas as ações lógicas para desempenhar a função da aplicação web.
 
 ## 5.1 - Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-![diagram_class_v3.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/diagram_class_v3.png)
+![diagram_class_v3.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/diagram_class_v3.png)  
+Fonte: Elaborada pelo autor  
 
 [diagram_class_v2.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/diagram_class_v2.png)
 
@@ -95,9 +97,9 @@ Os templates no modelo MTV tem o mesmo papel das views no modelo MVC, ela tem o 
 As views no MTV são as que causam maior desentendimento para os usuario do MVC, porem pode ser visto apenas como uma questão de nomenclatura, por esses motivos é importante deixar claro que essas views são mais próximas do conceito de controller do que propriamente as views do modelo MVC, elas são denominadas dessa maneira pois foi a maneira que os criadores viram, que a view são os dados que o usuário pode visualizar e nao como eles visualizam, portanto, nessa arquitetura a view é a responsável pelo o retorno da url junto do respectivos dados a serem exibidos para o usuário, em comunicação constante entre a camada dos templates e a camada das models.
 
 
-![mtv_implementacao.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/mtv_implementacao.png)
+![mtv_implementacao.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/mtv_implementacao.png)  
+Fonte: MVC and Django - Lectures Webcourse<sup>2</sup>
 
-fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
 
 
@@ -107,7 +109,7 @@ fonte: http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4
 
 # 8 - Tamanho e Desempenho
 
-Por conta da natureza da aplicação, espera-se que os usuários sejam apenas os funcionários, devidamente cadastrados, do Instituto Elos de Solidariedade. Por conta disso, não é prevista uma grande quantidade de acessos nem o processamento de um grande volume de dados, por tanto não será exigente quanto ao hardware de hospedagem da plataforma. Portanto, o grande fator limitante no quesito desempenho é a velocidade da conexão e do servidor.
+Por conta da natureza da aplicação, espera-se que os usuários sejam apenas os funcionários, devidamente cadastrados, do Instituto Elos de Solidariedade. Por conta disso, não é prevista uma quantidade diária de acessos maior do que o número de doadores cadastrados no sistema, nem o processamento de um grande volume de dados, por tanto não será exigente quanto ao hardware de hospedagem da plataforma. Portanto, o grande fator limitante no quesito desempenho é a velocidade da conexão e do servidor.
 
 # 9. Referências Bibliográficas
 
@@ -117,4 +119,6 @@ FACOM UFU. Artefato: Documento de Arquitetura de Software. Disponível em: <http
 
 BLOG EASY LEARNING GURU. Implementing MTV model in Python Django. Disponível em: <http://blog.easylearning.guru/implementing-mtv-model-in-python-django/>. Acesso em 30 de agosto de 2017.
 
-DJANGO BOOK. Disponível em: <https://djangobook.com/model-view-controller-design-pattern/>. Acesso em 30 de agosto de 2017.
+DJANGO BOOK. Disponível em: <https://djangobook.com/model-view-controller-design-pattern/>. Acesso em 30 de agosto de 2017.  
+<sup>1</sup> Disponível em: < http://blog.easylearning.guru/implementing-mtv-model-in-python-django/ >. Acessado em: 30 de agosto de 17.    
+<sup>2</sup> Disponível em: < http://lectures.webcourse.niksula.hut.fi/05_mvc_django.html#/2/4 >. Acessado em: 30 de agosto de 17.  
