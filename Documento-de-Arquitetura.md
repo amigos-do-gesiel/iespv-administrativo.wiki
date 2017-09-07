@@ -2,6 +2,7 @@
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
 |30/08/2017|0.1| Criação e elaboração da primeira versão do documento | Marco Kuroiva e Ulysses Bernard|
+|06/09/2017|0.2| Correção de erros do documento | Guilherme Sant'Ana |
 
 # 1. Introdução
 
