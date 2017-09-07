@@ -5,6 +5,7 @@
 |23/08/2017|0.1|Versão inicial |Anderson Silva, Ulysses Bernard|
 |25/08/2017|0.2|Detalhando o Ambinete e refinando o documento|Ulysses Bernard|
 |30/08/2017|0.3|Atualização no banco de dados utilizado, correções ortográficas no documento, Referências Bibliográficas|Caio Nunes|
+|07/09/2017|0.4|Evoluções propostas pelo monitor|Guilherme Sant'Ana e Marco Kuroiva|
 #### Versão 0.3
 
 ## 1. Introdução
@@ -40,15 +41,19 @@ O projeto deve conter duas principais branchs. A branch master e a branch develo
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/branch.jpg)
 
+#### 2.5.1. Testes
+
+Os testes unitários deverão ser feitos e commitados na branch da sua respectiva função/método. Desta forma, todos os testes estarão dentro da branch da sua funcionalidade, tornando mais fácil o rastreamento de cada teste.
+
 ## 3. Controle de Mudança
 
-### 3.1. Milestones
+### 3.1. Issues
 
-As solicitações de mudanças no código devem ser realizadas através de issues, para maior compreensão da mudança sugerida deve ser criada uma milestone com título significativo e descrição informando as histórias de usuário afetadas pela as alterações que a issue propõe.
+As solicitações de mudanças no código serão realizadas através de issues, e todas as issues deverão estar agrupadas em milestones. Além disso, elas devem esclarecer as áreas de mudanças propostas. Dessa forma, é possível obter um maior controle e organizações das mudanças e dos impactos de cada issue no projeto. Na descrição da issue deve estar presente: data de solicitação, data de aprovação, responsável por aprovar alterações e detalhamento da alteração proposta.
 
-### 3.2. Issues
+### 3.2. Milestones
 
-A criação de uma issue está condicionada à criação de uma milestone que deve esclarecer a área das mudanças propostas. Na descrição da issue deve estar presente: data de solicitação, data de aprovação, responsável por aprovar alterações e detalhamento da alteração proposta.
+As milestones funcionarão como um container de issues. Elas agruparão as issues que estão relacionadas, seja por funcionalidade, tema ou período de tempo. O título de cada milestone deverá possuir um nome significativo e descrição informando os impactos gerais das issues que pertencerão à esta milestone.
 
 ## 4. Commits
 
@@ -75,8 +80,8 @@ git commit --author
 git commit -s
 ```  
 ### 4.3. Resolução de Issues
-Após solucionar uma issue o commit com a solução deverá possuir a messagem de correção, de acordo com as regras expostas no tópico 4.1, seguido pelo número de identificação da issue que está sendo corrigida. 
- 
+Após solucionar uma issue o commit com a solução deverá possuir a mensagem de correção, de acordo com as regras expostas no tópico 4.1, seguido pelo número de identificação da issue que está sendo corrigida.
+
 Exemplo:  
 ```shell
 git commit -m "Fixing loading page problem #1234"
@@ -109,7 +114,7 @@ Google Drive| ------|Ferramenta para armazenagem de artefatos
 
 ### 6.1. Travis CI
 
-O Travis CI será a ferramenta de integração contínua utilizada no projeto, nela será analisado a boa execução do programa e métricas de boa qualidade que codigo tais como complexidade ciclomática, duplicidade do código, folha de estilo, média de linhas por método e testes unitários.
+O Travis CI será a ferramenta de integração contínua utilizada no projeto, nela será analisado a boa execução do programa e métricas de boa qualidade que código tais como complexidade ciclomática, duplicidade do código, folha de estilo, média de linhas por método e testes unitários.
 
 
 ## 7. Deployment
