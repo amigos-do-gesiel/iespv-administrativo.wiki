@@ -73,6 +73,13 @@ git commit --author
 ```
 ```shell
 git commit -s
+```  
+### 4.3. Resolução de Issues
+Após solucionar uma issue o commit com a solução deverá possuir a messagem de correção, de acordo com as regras expostas no tópico 4.1, seguido pelo número de identificação da issue que está sendo corrigida. 
+ 
+Exemplo:  
+```shell
+git commit -m "Fixing loading page problem #1234"
 ```
 
 
@@ -98,6 +105,7 @@ Git        |2.14    |Sistema de versionamento de código
 GitHub     |2.14    |Ferramenta de gerenciamento dos artefatos
 MariaDB    |10.1.9  |Banco de dados relacional open source
 Travis CI  |--------|Ferramenta de Integração Contínua
+Google Drive| ------|Ferramenta para armazenagem de artefatos
 
 ### 6.1. Travis CI
 
