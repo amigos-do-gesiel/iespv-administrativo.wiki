@@ -51,7 +51,7 @@ Q1 - O código está manutenível?
 | Fórmula             | V(G) = e - n + p Onde ‘V(G)' é a complexidade ciclomática, ‘n’, o número de vértices; ‘e’, de arestas; e ‘p’, de componentes conectados. |
 | Escala da Medição   | Racional  |
 | Coleta              | A coleta será elaborada por meio da ferramenta _Codepaths_  |
-| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua, analisando commits que ultrapassem  o limite determinado e caso não haja motivo que justifique a alta complexidade, bloquear commit, que deve ser implementado apenas quando refatorado. |
+| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua, analisando commits que ultrapassem  o limite determinado e caso não haja motivo que justifique a alta complexidade, bloquear commit. |
 | Análise             | Nível aceitável - 0 a 25; Refatoração de método - 26 a 60; Muito complexa (perigo) - 61 e acima   |
 | Ação                | Realizar uma refatoração dos métodos com alta complexidade. |
 
