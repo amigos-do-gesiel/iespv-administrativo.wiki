@@ -8,6 +8,7 @@
 |24 de agosto de 2017  | 0.2 | Ferramentas de qualidade, revisão do plano GQM | Caio Nunes |
 |25 de agosto de 2017 | 0.3 | Refinamento das métricas determinadas | Caio Nunes |
 |04 de setembro de 2017| 0.4 |Introdução ao GQM e correçoes de ferramentas|Ulysses Lara|
+|08 de setembro de 2017| 0.5 | Correções indicadas pelo monitor | Anderson Silva | 
 ## Introdução
 
 Este documento visa o planejamento de aplicação de técnicas de medição para a garantia da qualidade do produto final. Para realização de medições efetivas dentro do contexto de software, a seleção das métricas, forma de coleta e ferramentas são parte fundamental. Diante disso, a equipe de Desenho de Software optou por utilizar o GQM (Goal-Question-Metric) como abordagem.
@@ -50,7 +51,7 @@ Q1 - O código está manutenível?
 | Fórmula             | V(G) = e - n + p Onde ‘V(G)' é a complexidade ciclomática, ‘n’, o número de vértices; ‘e’, de arestas; e ‘p’, de componentes conectados. |
 | Escala da Medição   | Racional  |
 | Coleta              | A coleta será elaborada por meio da ferramenta _Codepaths_  |
-| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua, bloqueando commits que ultrapassem  o limite determinado. |
+| Procedimentos       | Coleta da métrica através da ferramenta presente na integração contínua, analisando commits que ultrapassem  o limite determinado e caso não haja motivo que justifique a alta complexidade, bloquear commit, que deve ser implementado apenas quando refatorado. |
 | Análise             | Nível aceitável - 0 a 25; Refatoração de método - 26 a 60; Muito complexa (perigo) - 61 e acima   |
 | Ação                | Realizar uma refatoração dos métodos com alta complexidade. |
 
@@ -73,7 +74,7 @@ Q1 - O código está manutenível?
 | Escala da Medição   |  Racional |
 | Coleta              | A coleta será efetuada através da folha de estilo padrão do python: _Pep8_.  |
 | Procedimentos       | Coleta da métrica através da folha de estilo presente na integração contínua, impedindo commits que não respeitem a mesma.  |
-| Análise             |A ferramenta irá apontar trechos do código onde regras da folha de estilo forem violadas.|
+| Análise             |A ferramenta irá apontar trechos do código onde regras da folha de estilo forem violadas, não será aceito código fora do padrão, o commit só será incorporado e implementado apos refatoração.|
 | Ação                | Refatorar as linhas apontadas pela ferramenta.  |
 
 | Métrica             | M4 - Média de linhas por método |
@@ -84,7 +85,7 @@ Q1 - O código está manutenível?
 | Escala da Medição   | Racional  |
 | Coleta              | A coleta será efetuada através da ferramenta PyFlakes.  |
 | Procedimentos       | Coleta da métrica através da ferramente presente na integração contínua.  |
-| Análise             | A ferramenta irá apontar trechos de código onde os métodos ultrapassam a média de linhas sugeridas.  |
+| Análise             | A ferramenta irá apontar trechos de código onde os métodos ultrapassam a média de linhas sugeridas, até 15 linhas bom, até 20 linhas aceitável.  |
 | Ação                | Refatorar o método com um grande número de linhas em dois ou mais, com um número menor de métodos e com menos tarefas. |
 
 | Métrica             | M5 - Cobertura de testes  |
