@@ -20,8 +20,10 @@ Para auxiliar no entendimento do contexto do cliente, das entidades envolvidas e
 
 # 3. Modelagem I* SR
 ## 3.1 Instituto
-![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR.png)  
+![SR1v2](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/istar/sr1_v2.png)
+[SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR.png)  
 ## 3.2 Pessoas Carentes
 ![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR(1).png)
 ## 3.3 Doador
-![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR(2).png)
+![SR1v2](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/istar/sr3_v2.png)
+[SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR(2).png)
