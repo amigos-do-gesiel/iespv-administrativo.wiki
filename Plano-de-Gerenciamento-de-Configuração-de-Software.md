@@ -130,19 +130,19 @@ Após o desenvolvimento de uma versão estável do software a aplicação será 
 ### 8.2 Principais comandos
 
 __2.1 Inicia a máquina virtual mantendo-a no virtualbox__  
-`$  vagrant up --provider=virtualbox`
+`$  vagrant up providas
 
 __2.2 O vagrant provision atualiza a box com os scripts do puppet e do shell.__  
 `$ vagrant provision`
 
 __2.3 Devemos entrar na maquina virtual através do comandos__  
-`$ vagrant ssh`
+`$ vagrant ssh providas`
 
 __2.4 A pasta com o projeto pode ser encontrada com o seguinte comando__  
 `$ cd /vagrant/<Pasta do Projeto>`
 
 __2.5 Para rodar a aplicação execute o comandos__   
-`$ python manage.py runserver 0.0.0.0:8000`
+`$ python3 manage.py runserver 0.0.0.0:8000`
 
 
 __2.6 Agora para acessarmos o sistema colocamos o endereço IP disponível na arquivo VagrantFile na url do browser.__  
