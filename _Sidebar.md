@@ -17,11 +17,12 @@
 ## **Metodologia**
 >* [Metodologia de Desenvolvimento](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Metodologia-de-Desenvolvimento)
 
-## **Gerência de Projeto**
->* [Plano de Gerenciamento de Qualidade](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Medi%C3%A7%C3%B5es)
->* [Plano de Gerenciamento de Comunicação](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
->* [Plano de Gerenciamento de Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
->* [Plano de Gerenciamento de Requisitos]()
+## **Planos de Gerenciamento**
+>* [Projeto]()
+>* [Qualidade](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Medi%C3%A7%C3%B5es)
+>* [Comunicação](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
+>* [Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
+>* [Requisitos]()
 
 ## **Arquitetura e Design**
 >* [Diagrama de Classes](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/)
