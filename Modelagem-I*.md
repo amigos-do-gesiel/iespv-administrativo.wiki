@@ -6,16 +6,22 @@
 |18 de agosto de 2017  | 0.3 | Compressão de atores | Jeferson Alves |
 |24 de agosto de 2017  | 0.4 | Adição de novos laços e correção do diagrama  | Jeferson Alves |
 |03 de setembro de 2017  | 0.5 | Adicionando modelagem SR dos atores envolvidos | Guilherme Sant'Ana |
+|11 de setembro |0.6|Introdução e Melhoria da modelagem I* SR|Ulysses Lara|
 
-# 1. Modelagem I* SD
-Para auxiliar no entendimento do contexto do cliente, das entidades envolvidas e suas relações, modelou-se a situação com o auxílio do Framework I*. 
+# 1. Introdução
+O I* é uma abordagem de modelagem de requisitos emergente,
+esse framework conceitual tem como foco a engenharia de requisitos orientado a agentes, centralizando nas caracteristicas intencionais do agente, como os goals(Objetivos), beliefs(crenças), abilities(habilidades), commitments(compromissos).
+
+É aconselhável o uso desse framework no processo da engenharia de requisitos em uma etapa de mapeamento de interesses dos envolvidos.
+# 2. Modelagem I* SD
+Para auxiliar no entendimento do contexto do cliente, das entidades envolvidas e suas relações, modelou-se a situação com o auxílio do Framework I*.
 
 ![image.jpg](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/i-estrela_sd.jpg)
 
-# 2. Modelagem I* SR
-## 2.1 Instituto
+# 3. Modelagem I* SR
+## 3.1 Instituto
 ![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR.png)  
-## 2.2 Pessoas Carentes
+## 3.2 Pessoas Carentes
 ![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR(1).png)
-## 2.3 Doador
+## 3.3 Doador
 ![SR1v1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/estrelaSR(2).png)
