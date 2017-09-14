@@ -130,7 +130,7 @@ Após o desenvolvimento de uma versão estável do software a aplicação será 
 ### 8.2 Principais comandos
 
 __2.1 Inicia a máquina virtual mantendo-a no virtualbox__  
-`$  vagrant up providas
+`$  vagrant up providas`
 
 __2.2 O vagrant provision atualiza a box com os scripts do puppet e do shell.__  
 `$ vagrant provision`
