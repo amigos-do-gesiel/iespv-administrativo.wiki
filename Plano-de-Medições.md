@@ -8,14 +8,15 @@
 |24 de agosto de 2017  | 0.2 | Ferramentas de qualidade, revisão do plano GQM | Caio Nunes |
 |25 de agosto de 2017 | 0.3 | Refinamento das métricas determinadas | Caio Nunes |
 |04 de setembro de 2017| 0.4 |Introdução ao GQM e correçoes de ferramentas|Ulysses Lara|
-|08 de setembro de 2017| 0.5 | Correções indicadas pelo monitor | Anderson Silva | 
+|08 de setembro de 2017| 0.5 | Correções indicadas pelo monitor | Anderson Silva |
+
 ## Introdução
 
 Este documento visa o planejamento de aplicação de técnicas de medição para a garantia da qualidade do produto final. Para realização de medições efetivas dentro do contexto de software, a seleção das métricas, forma de coleta e ferramentas são parte fundamental. Diante disso, a equipe de Desenho de Software optou por utilizar o GQM (Goal-Question-Metric) como abordagem.
 
 ## GQM
 
-A abordagem empregada no GQM tem a finalidade de medir para melhorar, onde ele se propõe a definir objetivos para o projeto e quebra-los em questões e por último chegar a parte menos abstraída das métricas a serem coletadas.  Quando executado de maneira correta o GQM da ao projeto uma visão geral dos embargos no caminho dos objetivos do seu projeto.
+A abordagem empregada no GQM tem a finalidade de medir para melhorar, ele se propõe a definir objetivos para o projeto, quebrá-los em questões e por último chegar até a parte menos abstrata, que são as métricas a serem coletadas.  Quando executado de maneira correta o GQM dá ao projeto uma visão geral dos embargos no caminho dos objetivos do seu projeto.
 
 Para a definição e seleção das métricas, a abordagem GQM (Goal-Question-Metric) propõe um modelo de medição com três níveis:
 * Nível Conceitual (Goal - Objetivo): Define-se um objetivo à um objeto, que pode ser um produto, processo ou recurso.
