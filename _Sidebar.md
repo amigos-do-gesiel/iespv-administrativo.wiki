@@ -20,8 +20,8 @@
 ## **Planos de Gerenciamento**
 >* [Projeto]()
 >* [Qualidade](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Medi%C3%A7%C3%B5es)
->* [Comunicação](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
->* [Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
+>* [Ferramentas de Gestão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
+>* [Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Ferramentas-de-gestao)
 >* [Requisitos]()
 
 ## **Arquitetura e Design**
