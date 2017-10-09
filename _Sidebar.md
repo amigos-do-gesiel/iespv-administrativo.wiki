@@ -29,3 +29,4 @@
 >* [Diagrama de Atividades](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Diagrama-de-Atividades)
 >* [Contrato de Operações](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Contrato-de-Operações)
 >* [Documento de Arquitetura](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Arquitetura)
+>* [Padrões Aplicados](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Padr%C3%B5es-Aplicados)
