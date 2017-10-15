@@ -1,0 +1,1 @@
+# Padrões GRASPS utilizados na Solução
