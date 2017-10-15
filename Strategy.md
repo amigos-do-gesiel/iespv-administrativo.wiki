@@ -8,7 +8,7 @@ varie independentemente dos clientes que o utilizam.
 A intenção do padrão nos direciona a situações de decisão, onde podemos usar estratégias diferentes para resolver uma nova situação. Este é um problema extremamente recorrente e por isso têm-se um padrão de projeto que o soluciona.
 
 ### 1.2. Problema e Motivação para uso do Strategy
-O problema típico resolvido pelo padrão Strategy foi identificado também no IESPV. Um doador pode doar ao instituto uma quantia em dinheiro, mas também pode doar equipamentos que podem ser usados. As duas estratégias para realizar uma doação foram então modeladas e implementadas usando o padrão GOF Strategy.
+O problema típico resolvido pelo padrão Strategy foi identificado também no IESPV. Um doador pode doar ao instituto uma quantia em dinheiro, mas também pode doar equipamentos úteis ao mesmo. As duas estratégias para realizar uma doação foram então modeladas e implementadas usando o padrão GOF Strategy.
 
 ## 2. Modelagem
 ## 3. Implementação
