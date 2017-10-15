@@ -18,11 +18,9 @@
 >* [Metodologia de Desenvolvimento](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Metodologia-de-Desenvolvimento)
 
 ## **Planos de Gerenciamento**
->* [Projeto]()
 >* [Qualidade](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Medi%C3%A7%C3%B5es)
 >* [Ferramentas de Gestão](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Ferramentas-de-gestao)
 >* [Configuração](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Plano-de-Gerenciamento-de-Configuração-de-Software)
->* [Requisitos]()
 
 ## **Arquitetura e Design**
 >* [Diagrama de Classes](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/)
@@ -30,7 +28,7 @@
 >* [Contrato de Operações](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Contrato-de-Operações)
 >* [Documento de Arquitetura](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Documento-de-Arquitetura)
 
-## **Padrões de Projeto**
+## **Padrões de Projeto Aplicados**
 >* [GOF State](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/State)
 >* [GOF Strategy](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Strategy)
 >* [GOF Observer](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Observer)
