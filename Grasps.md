@@ -1,10 +1,14 @@
-## Padrões GRASPS
-O que são e tals
+## Padrões GRASP
+Os padrões de projeto GRASP (General Responsability Assignment Software Patterns) são padrões que fornecem uma abordagem sistemática para a atribuição de responsabilidades às classes de um projeto:
+
+* De conhecimento(knowing): sobre dados privativos e encapsulados; sobre objetos relacionados; sobre coisas que pode calcular e derivar.
+
+* De realização(doing): fazer alguma coisa em si mesmo; iniciar uma ação em outro objeto; controlar e coordenar atividades em outros objetos.
 
 ## Aplicação no projeto
 * Controller
 * Creator
-* Hight cohesion
+* High cohesion
 * Indirection
 * Expert
 * Low Coupling
