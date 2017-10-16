@@ -17,6 +17,8 @@ Como o IESPV não tem horário de funcionamento definido, o Padrão observer ir�
 2 - Notificar os Administradores quando um secretário realizar login depois de 6 horas do login liberado
 
 ## 2. Modelagem
+[[images/padroes/observer.png| height=300px]]
+
 ## 3. Implementação
 
 ### 3.1 classes Observer e Observable
