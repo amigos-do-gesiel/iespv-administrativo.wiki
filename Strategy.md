@@ -15,11 +15,17 @@ O problema típico resolvido pelo padrão Strategy foi identificado também no I
 
 ## 3. Padrões
 
-![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/cash_donation.png)
-![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/donation_statrategy.png)
-![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/equipment_donation.png)
+## 3.1 Como ocorre a escolha da estrategia
 ![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/select_donation.png)
 
+## 3.2 Cliente e classe com métodos abstratos
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/donation_statrategy.png)
+
+## 3.3 Classe concreta 
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/cash_donation.png)
+
+## 3.4 Classe concreta
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/equipment_donation.png)
 
 
 ## 4. Referências
