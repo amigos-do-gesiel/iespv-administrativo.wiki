@@ -17,3 +17,15 @@ No projeto, foram aplicados vários dos padrões GRASP em conjunto com os padrõ
 * Polymorphism
 * Protected Variations
 * Pure fabrication
+
+## Strategy/State
+
+* High cohesion
+* Low Coupling
+* Polymorphism
+
+## Observer
+
+* Polymorphism
+* Expert
+
