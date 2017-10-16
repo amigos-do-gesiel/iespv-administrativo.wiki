@@ -11,7 +11,7 @@ Dada a definição da intenção, optou-se por utilizá-lo como um espião de ac
 ### 1.2. Problema e Motivação para uso do Observer
 No Istituto Elos de Solidariedade Pró Vidas, aconteceram episódios de furto de informações por funcionários, essas informações (dados dos doadores), garantem que os mesmos continuam doando para o instituto, os funcionários que furtaram as informações as vendiam para outros instituições para as mesmas tentarem levar o doador para sua instituição, com isso quando tinham sucesso os doadores na maioria das vezes deixam de doar para o IESPV. Pensando nesse problema e com a chegada do software para gestão dos doadores, modelou-se a aplicação para notificar os administradores do instituto caso os secretarios façam login fora do horário de trabalho e permitir a esta bloquear um acesso não autorizado. 
 
-Como o IESP não tem horário de funcionamento definido, o Padrão observer irá funcionar com alguns criterios que são:
+Como o IESPV não tem horário de funcionamento definido, o Padrão observer irá funcionar com alguns criterios que são:
 
 1 - Notificar os Administradores quando um secretário realizar login em dia diferente da liberação do login 
 2 - Notificar os Administradores quando um secretário realizar login depois de 6 horas do login liberado
