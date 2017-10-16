@@ -6,7 +6,7 @@ Os padrões de projeto GRASP (General Responsability Assignment Software Pattern
 * De realização(doing): fazer alguma coisa em si mesmo; iniciar uma ação em outro objeto; controlar e coordenar atividades em outros objetos.
 
 ## Aplicação no projeto
-No projeto, foram aplicados vários dos padrões GRASP em conjunto com os padrões GOF, como pode ser evidenciado no diagrama de classes do projeto e na implementação do mesmo. Abaixo estão estes padrões e onde foram aplicados.
+No projeto, foram aplicados vários dos padrões GRASP em conjunto com os padrões GOF, como pode ser evidenciado no diagrama de classes do projeto e na implementação do mesmo. Abaixo estão estes padrões e exemplo de aplicações.
 
 * Controller
 * Creator
