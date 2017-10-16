@@ -11,7 +11,7 @@ A intenção do padrão nos direciona a situações de decisão, onde podemos us
 O problema típico resolvido pelo padrão Strategy foi identificado também no IESPV. Um doador pode doar ao instituto uma quantia em dinheiro, mas também pode doar equipamentos úteis ao mesmo. As duas estratégias para realizar uma doação foram então modeladas e implementadas usando o padrão GOF Strategy.
 
 ## 2. Modelagem
-[[images/padroes/strategy.png| height=300px]]
+[[images/padroes/strategy/DiagramaHeranca.png| height=300px]]
 
 ## 3. Padrões
 
