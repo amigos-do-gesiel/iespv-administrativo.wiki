@@ -10,7 +10,7 @@ O padrão State, resolve o problema de objetos que possuem estados e precisam re
 No contexto do IESPV, um equipamento pode estar diponível para uso, pode estar indisponível por quebra, ou por ter sido emprestado a algum pareceiro. Observou-se uma situação potencial para aplicação do padrão State, que modela estas situações como estados e permite a transição entre eles.  
 
 ## 2. Modelagem
-## 3. Implementação
+[[images/padroes/state.png| height=300px]]
 
 ## 4. Referências
 > [1] Gamma, Erich; Richard Helm, Ralph Johnson, John M.
