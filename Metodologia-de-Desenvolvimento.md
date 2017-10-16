@@ -200,7 +200,7 @@ As	histórias são um descritivo claro do ponto de vista de um stakeholder do pr
 
 ## Ciclo de vida adotado no projeto
 
-	Este projeto adotará um ciclo de vida híbrido onde utilizará de artefatos do RUP, SCRUM e do XP, assim como boas práticas dos mesmos para um melhor aproveitamento dos recursos disponíveis;
+	Este projeto adotará um ciclo de vida próprio onde utilizará de artefatos do RUP, SCRUM e do XP, assim como boas práticas dos mesmos para um melhor aproveitamento dos recursos disponíveis;
 
 # 3. Processo de desenvolvimento
 
