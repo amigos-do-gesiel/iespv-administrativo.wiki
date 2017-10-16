@@ -13,6 +13,15 @@ O problema típico resolvido pelo padrão Strategy foi identificado também no I
 ## 2. Modelagem
 [[images/padroes/strategy.png| height=300px]]
 
+## 3. Padrões
+
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/cash_donation.png)
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/donation_statrategy.png)
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/equipment_donation.png)
+![](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/iespv-administrativo/images/padroes/strategy/select_donation.png)
+
+
+
 ## 4. Referências
 > [1] Gamma, Erich; Richard Helm, Ralph Johnson, John M.
 Vlissides. *Padrões de projeto: soluções reutilizáveis de
