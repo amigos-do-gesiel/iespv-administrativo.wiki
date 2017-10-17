@@ -27,6 +27,4 @@ Podemos perceber que o stategy oferece uma maneira de variar estrategias para re
 
 Uma das maiores preocupações do projeto é tentar solucionar um problema vinculado a segurança, monitorar o acesso de pessoas logadas no sistema. O padrão obserever proporciona uma solução para realizar esse controle de acesso. É implementado interfaces com métodos que garantem realizar o controle, que é o "core" do polimorfismo, essa sobrescrica de métodos.   
 
-* Expert
-
 
