@@ -36,3 +36,6 @@
 >* [GOF Strategy](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Strategy)
 >* [GOF Observer](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Observer)
 >* [GRASPS](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Grasps)
+
+## Resultados de qualidade
+>* [Testes](https://github.com/amigos-do-gesiel/iespv-administrativo/wiki/Testes)
